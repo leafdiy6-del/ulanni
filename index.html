@@ -322,6 +322,15 @@ dialog.qo::backdrop{background:rgba(52,63,28,.55);backdrop-filter:blur(3px)}
 .svc .i{color:var(--olive);width:22px;height:22px}
 .svc label:has(input:checked){border-color:var(--olive);background:#eef0dc;box-shadow:inset 0 0 0 1px var(--olive)}
 .svc label:has(input:focus-visible){outline:3px solid var(--rose-deep);outline-offset:2px}
+.upl{position:relative;display:flex;align-items:center;gap:10px;margin-top:12px;padding:12px 14px;border:1.5px dashed var(--gold);border-radius:10px;background:#fff;font-size:17px;line-height:1.25;color:var(--muted);cursor:pointer}
+.upl .i{width:24px;height:24px;color:var(--rose-deep)}
+.upl input{position:absolute;opacity:0;width:1px;height:1px}
+.upl:has(input:focus-visible){outline:3px solid var(--rose-deep);outline-offset:2px}
+.upl-prev{display:flex;gap:8px;margin-top:8px}
+.upl-prev:empty{display:none}
+.upl-prev img{width:64px;height:64px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.qo-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.qo-actions .btn{flex:1 1 200px;justify-content:center}
 .qo .note{text-align:center}
 .qo .note a{font-weight:600;color:var(--olive-dark)}
 
@@ -413,6 +422,8 @@ dialog.qo::backdrop{background:rgba(52,63,28,.55);backdrop-filter:blur(3px)}
   <symbol id="i-sparkle" viewBox="0 0 32 32"><path d="M16 4l2.3 7.7L26 14l-7.7 2.3L16 24l-2.3-7.7L6 14l7.7-2.3z"/><path d="M25 22v6M22 25h6"/></symbol>
   <symbol id="i-tag" viewBox="0 0 32 32"><path d="M4.5 15.5v-10a1 1 0 0 1 1-1h10l12 12a1.5 1.5 0 0 1 0 2.1l-8.9 8.9a1.5 1.5 0 0 1-2.1 0z"/><circle cx="10" cy="10" r="2"/></symbol>
   <symbol id="i-form" viewBox="0 0 32 32"><rect x="7" y="4" width="18" height="24" rx="2.5"/><path d="M11 10h10M11 15h10M11 20h6"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 32 32"><path d="M5 10.5h5l2.5-3.5h7l2.5 3.5h5a1.5 1.5 0 0 1 1.5 1.5v13a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 25V12A1.5 1.5 0 0 1 5 10.5z"/><circle cx="16" cy="18" r="4.5"/></symbol>
+  <symbol id="i-sms" viewBox="0 0 32 32"><path d="M5 6.5h22a1.5 1.5 0 0 1 1.5 1.5v14a1.5 1.5 0 0 1-1.5 1.5H13l-6 5v-5H5A1.5 1.5 0 0 1 3.5 22V8A1.5 1.5 0 0 1 5 6.5z"/><path d="M10 13h12M10 17.5h8"/></symbol>
 </svg>
 
 <div class="preview-bar"><a href="https://www.google.com/maps/search/?api=1&amp;query=Be%C5%BEigrad%206%2C%20Ljubljana" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>Bežigrad 6, Ljubljana</a><a href="tel:+38669304944"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>069 304 944</a><span>Predogled oblikovanja · cene, izdelki in programi še niso potrjeni</span></div>
@@ -786,8 +797,13 @@ dialog.qo::backdrop{background:rgba(52,63,28,.55);backdrop-filter:blur(3px)}
           <select name="part"><option value="Dopoldne">Dopoldne</option><option value="Popoldne">Popoldne</option><option value="Vseeno">Vseeno</option></select>
         </label>
       </div>
+      <label class="upl"><input type="file" name="photos" accept="image/*" multiple data-upl><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg><span class="upl-t" data-dyn>Dodaj fotografijo oblačila (neobvezno)</span></label>
+      <div class="upl-prev" data-dyn></div>
       <p class="err" role="alert"></p>
-      <button class="btn" type="submit"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Pošlji naročilo</button>
+      <div class="qo-actions">
+        <button class="btn" type="submit"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Pošlji naročilo</button>
+        <a class="btn ghost" id="qo-sms" href="sms:+38669304944"><svg class="i" aria-hidden="true"><use href="#i-sms"/></svg>Pošlji SMS</a>
+      </div>
       <p class="ok" role="status">Predogled: naročilo je izpolnjeno pravilno, vendar se podatki nikamor ne pošljejo.</p>
       <p class="note">Raje pokličeš? <a href="tel:+38669304944">069 304 944</a></p>
     </form>
@@ -819,7 +835,9 @@ dialog.qo::backdrop{background:rgba(52,63,28,.55);backdrop-filter:blur(3px)}
     'Izberi storitev, pusti ime in telefon – termin ti potrdimo s klicem.':'Pick a service, leave your name and phone number, and we’ll call to confirm the time.',
     'Naroči':'Book','v trgovini':'in the shop','Raje pokličeš?':'Prefer to call?','Celoten obrazec za rezervacijo':'Full booking form',
     'Izberi storitev in pusti telefon. Poklicali te bomo in potrdili termin.':'Choose a service and leave your phone number. We’ll call you to confirm the time.',
-    'Pošlji naročilo':'Send order',
+    'Pošlji naročilo':'Send order','Pošlji SMS':'Send SMS',
+    'Dodaj fotografijo oblačila (neobvezno)':'Add a photo of the garment (optional)','Dodane fotografije':'Photos added',
+    'Pozdravljeni, Ulanni! Želim:':'Hello Ulanni, I would like:','Dan':'Day',
     'Predogled: naročilo je izpolnjeno pravilno, vendar se podatki nikamor ne pošljejo.':'Preview: the order is filled in correctly, but no data is sent anywhere.',
     'Storitve':'Services','Kaj te pripelje k nam?':'What brings you to us?',
     'Več kot trgovina. Nov pogled na modo, lepoto in ponovno uporabo.':'More than a shop. A new view of fashion, beauty and reuse.',
@@ -1008,6 +1026,7 @@ dialog.qo::backdrop{background:rgba(52,63,28,.55);backdrop-filter:blur(3px)}
     if(!qo||typeof qo.showModal!=='function')return false;
     if(svc)$$('input[name=svc]',qo).forEach(function(r){r.checked=r.value===svc});
     $('.ok',qo).classList.remove('on');$('.err',qo).textContent='';
+    smsBody();
     qo.showModal();
     $('input[name=name]',qo).focus();
     return true;
@@ -1017,6 +1036,24 @@ dialog.qo::backdrop{background:rgba(52,63,28,.55);backdrop-filter:blur(3px)}
     if(t&&openQO(t.dataset.qo)){e.preventDefault();closeMenu()}
   });
   if(qo)qo.addEventListener('click',function(e){if(e.target===qo||e.target.closest('[data-close]'))qo.close()});
+
+  /* quick order: garment photos + SMS with the filled-in details */
+  var qoForm=$('form',qo),upl=$('input[data-upl]',qo),uplT=$('.upl-t',qo),uplP=$('.upl-prev',qo),smsA=$('#qo-sms');
+  function uplText(){var n=upl.files.length;uplT.textContent=n?T('Dodane fotografije')+': '+n:T('Dodaj fotografijo oblačila (neobvezno)')}
+  upl.addEventListener('change',function(){
+    uplP.innerHTML='';
+    [].slice.call(upl.files,0,4).forEach(function(f){var im=document.createElement('img');im.src=URL.createObjectURL(f);im.alt='';uplP.appendChild(im)});
+    uplText();
+  });
+  function smsBody(){
+    var s=$('input[name=svc]:checked',qo),d=$('select[name=day]',qo),p=$('select[name=part]',qo),nm=$('input[name=name]',qo).value.trim();
+    var opt=function(sel){var o=sel&&sel.options[sel.selectedIndex];return o?o.textContent.trim():''};
+    var b=T('Pozdravljeni, Ulanni! Želim:')+' '+(s?T(s.value):'')+'. '+T('Dan')+': '+opt(d)+', '+opt(p)+'.'+(nm?' '+nm:'');
+    smsA.href='sms:+38669304944?&body='+encodeURIComponent(b);
+  }
+  qoForm.addEventListener('input',smsBody);qoForm.addEventListener('change',smsBody);
+  qoForm.addEventListener('reset',function(){setTimeout(function(){uplP.innerHTML='';uplText();smsBody()})});
+  onLang.push(function(){uplText();smsBody()});
 
   /* floating quick-order button: shows after the hero */
   var fab=$('#fab'),hero=$('.hero');
