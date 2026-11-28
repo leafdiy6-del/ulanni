@@ -1,0 +1,1004 @@
+<!doctype html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ulanni · Hiša ponovne uporabe</title>
+<meta name="description" content="Ulanni – second hand, šiviljstvo, stilsko svetovanje in spletna učilnica. Bežigrad 6, Ljubljana. Lepo ostane. Novo zaživi.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C26E7D' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 8v10'/%3E%3Cpath d='M12 9.5C11 6 8 4 5.2 4 3.3 4 3 6.8 4 8.8s3 3.2 5.2 3.2C7 12 5 14 6 16s3.3 2 5-.2c.7-1 1-2 1-3'/%3E%3Cpath d='M12 9.5C13 6 16 4 18.8 4c1.9 0 2.2 2.8 1.2 4.8s-3 3.2-5.2 3.2c2.2 0 4.2 2 3.2 4s-3.3 2-5-.2c-.7-1-1-2-1-3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBF6F0; --paper:#FFFDFA; --blush:#F7E7E0; --blush-2:#F2DAD2;
+  --rose:#C26E7D; --rose-deep:#9E4A5B; --olive:#4B5323; --olive-2:#5E6930; --olive-dark:#30361A;
+  --ink:#2E2A1F; --muted:#6F6758; --line:#E8DACD; --gold:#B8955A; --sage:#E5E8D6;
+  --serif:"Cormorant Garamond","Iowan Old Style",Georgia,serif;
+  --sans:"Jost","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --script:"Great Vibes","Snell Roundhand",cursive;
+  --r:18px; --shadow:0 18px 40px -24px rgba(75,60,40,.35);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+html[lang=sl] [lang=en]:not(html),html[lang=en] [lang=sl]:not(html){display:none!important}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+.ico{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.22em}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;margin:0;letter-spacing:-.005em}
+h2{font-size:clamp(34px,4.6vw,52px)}
+h3{font-size:26px}
+h2 em,h1 em{font-style:italic;color:var(--rose-deep)}
+p{margin:0}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:500 12.5px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--olive)}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor;opacity:.6}
+.script{font-family:var(--script);font-weight:400;color:var(--rose)}
+.lead{color:var(--muted);font-size:18px;max-width:56ch}
+.sec{padding:96px 0}
+.sec-head{display:grid;gap:14px;margin-bottom:44px;max-width:720px}
+.sec-head.center{margin-inline:auto;text-align:center;justify-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:999px;border:1px solid transparent;font:500 15px/1 var(--sans);text-decoration:none;transition:.2s;white-space:nowrap}
+.btn-olive{background:var(--olive);color:#fff}
+.btn-olive:hover{background:var(--olive-dark)}
+.btn-rose{background:var(--rose);color:#fff}
+.btn-rose:hover{background:var(--rose-deep)}
+.btn-line{border-color:var(--olive);color:var(--olive);background:transparent}
+.btn-line:hover{background:var(--olive);color:#fff}
+.btn-sm{padding:10px 16px;font-size:14px}
+.link{display:inline-flex;align-items:center;gap:8px;font-weight:500;color:var(--olive);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
+.link:hover{color:var(--rose-deep)}
+.note{font-size:13px;color:var(--muted);font-style:italic}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border-radius:999px;border:1px solid var(--line);background:var(--paper);font-size:14.5px;transition:.15s}
+.chip[aria-pressed=true]{background:var(--olive);border-color:var(--olive);color:#fff}
+
+/* top + header */
+.topbar{background:var(--olive-dark);color:#EDEBDD;font-size:13px}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding:8px 0}
+.topbar span{display:inline-flex;align-items:center;gap:7px}
+.topbar a{text-decoration:none}
+header.site{position:sticky;top:0;z-index:40;background:rgba(251,246,240,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;gap:22px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand .bfly{width:44px;height:auto}
+header.site .brand small{display:none}
+.brand b{display:block;font:400 40px/.9 var(--script);color:var(--olive)}
+.brand small{display:block;font:italic 500 13.5px/1.1 var(--serif);color:var(--rose-deep);margin-top:0;padding-left:4px}
+nav.main{display:flex;gap:22px;margin-left:auto}
+nav.main a{text-decoration:none;font-size:15px;color:var(--ink);position:relative;padding:6px 0}
+nav.main a:hover{color:var(--rose-deep)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--paper)}
+.lang button{border:0;background:none;padding:6px 10px;border-radius:999px;font-size:12.5px;font-weight:600;letter-spacing:.06em;color:var(--muted)}
+.lang button[aria-pressed=true]{background:var(--olive);color:#fff}
+.qo-btn{position:relative}
+.count{position:absolute;top:-6px;right:-6px;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--rose);color:#fff;font:600 11.5px/20px var(--sans);text-align:center;border:2px solid var(--bg)}
+.count:empty,.count[data-n="0"]{display:none}
+.burger{display:none;border:1px solid var(--line);background:var(--paper);border-radius:999px;width:44px;height:44px;align-items:center;justify-content:center}
+.mnav{display:none}
+
+/* hero */
+.hero{padding:56px 0 40px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:720px;height:720px;border-radius:50%;background:radial-gradient(circle,var(--blush) 0,rgba(247,231,224,0) 65%);z-index:-1}
+.hero-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:44px;align-items:center}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero h1{font-size:clamp(44px,5.4vw,72px);margin:18px 0 0}
+.hero h1 em{display:block}
+.orn{display:flex;align-items:center;gap:12px;color:var(--gold);margin:18px 0 6px;max-width:300px}
+.orn i{flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.orn i:last-child{background:linear-gradient(90deg,var(--gold),transparent)}
+.orn .ico{width:24px;height:24px;color:var(--olive)}
+.hero-script{font:400 clamp(32px,3.4vw,42px)/1.1 var(--script);color:var(--rose);margin:0 0 18px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 26px}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;color:var(--muted);font-size:14.5px}
+.trust span{display:inline-flex;align-items:center;gap:8px}
+.trust .ico{color:var(--rose)}
+.hero-art{margin:0;position:relative;isolation:isolate}
+.hero-art::before{content:"";position:absolute;inset:-6% -4%;border-radius:50%;background:radial-gradient(closest-side,var(--blush-2),rgba(247,231,224,0));z-index:-1}
+.hero-art img{width:100%;filter:drop-shadow(0 26px 34px rgba(120,80,60,.22))}
+.hero-art figcaption{text-align:center;font:italic 500 16px/1.4 var(--serif);color:var(--muted);margin-top:10px}
+
+/* quick tiles */
+.quick{margin-top:24px}
+.quick-box{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:var(--shadow)}
+.quick-top{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+.quick-top h3{font-size:30px}
+.quick-top p{color:var(--muted);font-size:14.5px}
+.tiles{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.tile{display:grid;justify-items:center;gap:8px;padding:18px 10px 16px;border-radius:16px;border:1px solid var(--line);background:var(--bg);text-align:center;font-size:14.5px;transition:.2s}
+.tile .ic{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--blush);color:var(--rose-deep);transition:.2s}
+.tile .ic .ico{width:26px;height:26px}
+.tile small{color:var(--muted);font-size:12.5px}
+.tile:hover{border-color:var(--rose);transform:translateY(-2px)}
+.tile:hover .ic{background:var(--rose);color:#fff}
+
+/* values */
+.values{padding:56px 0 0}
+.vals{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.val{padding:24px 20px;display:grid;gap:6px}
+.val+.val{border-left:1px solid var(--line)}
+.val .ico{width:26px;height:26px;color:var(--olive)}
+.val b{font:600 13px/1.2 var(--sans);letter-spacing:.16em;text-transform:uppercase;margin-top:6px}
+.val p{font-size:14.5px;color:var(--muted);line-height:1.5}
+
+/* services */
+.svcs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.2s}
+.svc:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.svc .pic{position:relative;aspect-ratio:16/8.5;overflow:hidden}
+.svc .pic img{width:100%;height:100%;object-fit:cover}
+.svc .badge{position:absolute;left:16px;bottom:-22px;width:48px;height:48px;border-radius:50%;background:var(--paper);display:grid;place-items:center;color:var(--rose-deep);border:1px solid var(--line)}
+.svc .pic{overflow:visible}
+.svc .pic img{border-radius:var(--r) var(--r) 0 0}
+.svc .body{padding:34px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.svc .num{font:600 12px/1 var(--sans);letter-spacing:.16em;color:var(--rose)}
+.svc p{color:var(--muted);font-size:15px}
+.svc .foot{margin-top:auto;padding-top:12px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.svc .from{font-size:14px;color:var(--olive);font-weight:500}
+
+/* boutique */
+.boutique{background:linear-gradient(180deg,var(--blush) 0,var(--bg) 100%)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.items{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.item{background:var(--paper);border-radius:var(--r);border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column}
+.item .ph{aspect-ratio:4/4.3;display:grid;place-items:center;position:relative;background:radial-gradient(circle at 50% 40%,#fff 0,var(--blush-2) 75%)}
+.item .ph .ico{width:96px;height:96px;stroke-width:.9;color:var(--rose-deep)}
+.item .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.item .kind,.item .st{z-index:1}
+.item .st{background:var(--paper);border-radius:999px;padding:4px 9px}
+.item .kind{position:absolute;top:12px;left:12px;background:var(--paper);border-radius:999px;padding:5px 10px;font:600 11px/1 var(--sans);letter-spacing:.12em;color:var(--olive)}
+.item .st{position:absolute;top:12px;right:12px;font-size:12px;display:flex;align-items:center;gap:6px;color:var(--olive)}
+.item .st::before{content:"";width:8px;height:8px;border-radius:50%;background:#7C9A54}
+.item .body{padding:16px 18px 18px;display:grid;gap:4px;flex:1}
+.item h4{margin:0;font:600 22px/1.15 var(--serif)}
+.item .meta{font-size:13.5px;color:var(--muted)}
+.item .row{display:flex;justify-content:space-between;align-items:center;margin-top:10px;gap:8px}
+.item .price{font:600 17px/1 var(--sans)}
+.add{text-decoration:none;white-space:nowrap;justify-content:center;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--olive);background:none;color:var(--olive);padding:8px 12px;border-radius:999px;font-size:13.5px;font-weight:500}
+.add:hover,.add.on{background:var(--olive);color:#fff}
+.products{margin-top:64px;display:grid;grid-template-columns:.8fr 2fr;gap:36px;align-items:center}
+.products>*{min-width:0}
+.prod-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.prod{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:12px;display:grid;gap:10px}
+.prod img{border-radius:12px;aspect-ratio:2/3;object-fit:cover;width:100%}
+.prod h4{margin:0;font:600 20px/1.15 var(--serif)}
+.prod .row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.prod small{color:var(--muted);font-size:13px}
+
+/* sewing */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.steps{display:grid;gap:14px;margin-top:28px}
+.step{display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start;padding:18px;border-radius:16px;background:var(--paper);border:1px solid var(--line)}
+.step .ic{width:52px;height:52px;border-radius:50%;background:var(--sage);color:var(--olive);display:grid;place-items:center}
+.step b{font:600 22px/1.2 var(--serif);display:block}
+.step p{color:var(--muted);font-size:15px}
+.plist{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:28px}
+.plist h3{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.plist h3 .ico{color:var(--rose)}
+.prow{display:grid;grid-template-columns:auto auto 1fr auto auto;gap:12px;align-items:center;padding:13px 0;border-bottom:1px dashed var(--line)}
+.prow:last-of-type{border-bottom:0}
+.prow .ico{color:var(--olive)}
+.prow .fill{border-bottom:1px dotted #d9c8b8;height:1px;align-self:end;margin-bottom:8px}
+.prow b{font-weight:600}
+.prow .add{padding:6px 10px}
+
+/* style */
+.style{background:var(--sage)}
+.style .split{align-items:center}
+.cardimg{border-radius:20px;box-shadow:var(--shadow);transform:rotate(-2deg)}
+.offers{display:grid;gap:12px;margin:26px 0}
+.offer{display:flex;gap:14px;align-items:start}
+.offer .ico{width:24px;height:24px;color:var(--rose-deep);margin-top:4px}
+.offer b{font:600 21px/1.2 var(--serif)}
+.offer p{font-size:15px;color:var(--muted)}
+.quiz{background:var(--paper);border-radius:20px;padding:22px;border:1px solid var(--line);margin-top:22px}
+.quiz .q{font:600 20px/1.25 var(--serif);margin:8px 0 12px}
+.quiz .opts{display:flex;flex-wrap:wrap;gap:8px}
+.quiz .bar{height:4px;background:var(--line);border-radius:4px;overflow:hidden}
+.quiz .bar i{display:block;height:100%;background:var(--rose);transition:.3s}
+.res{display:flex;gap:14px;align-items:center}
+.sw{display:flex;gap:5px}
+.sw i{width:26px;height:26px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line)}
+
+/* loyalty */
+.loyal{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.loyal .imgs{position:relative;min-height:440px}
+.loyal .imgs img{position:absolute;width:70%;border-radius:18px;box-shadow:var(--shadow)}
+.loyal .imgs img:last-child{width:50%}
+.loyal .imgs img:first-child{left:0;top:0;transform:rotate(-3deg)}
+.loyal .imgs img:last-child{right:0;bottom:0;transform:rotate(3deg)}
+.perks{display:grid;gap:10px;margin:22px 0 26px;padding:0;list-style:none}
+.perks li{display:flex;gap:12px;align-items:center}
+.perks .ico{color:var(--rose)}
+
+/* academy */
+.courses{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.course{border:1px solid var(--line);background:var(--paper);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:10px}
+.course .ic{width:50px;height:50px;border-radius:14px;background:var(--blush);color:var(--rose-deep);display:grid;place-items:center}
+.course ul{margin:4px 0 0;padding:0;list-style:none;display:grid;gap:6px;font-size:14.5px;color:var(--muted)}
+.course li{display:flex;gap:8px}
+.course li .ico{color:var(--olive);width:16px;height:16px;margin-top:4px}
+.course .price{margin-top:auto;padding-top:10px;font-weight:600;color:var(--olive)}
+.soon{display:inline-flex;align-self:start;gap:6px;align-items:center;font:600 11px/1 var(--sans);letter-spacing:.14em;color:var(--rose-deep);background:var(--blush);padding:6px 10px;border-radius:999px}
+.wait{margin-top:26px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:22px 26px;border-radius:20px;background:var(--olive);color:#F4F1E6}
+.wait form{display:flex;gap:8px;flex:1;max-width:460px}
+.wait input{flex:1;min-width:0;border:0;border-radius:999px;padding:13px 18px;font:inherit}
+.wait .btn{background:var(--rose);color:#fff}
+
+/* prices */
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.pcol{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.pcol h4{display:flex;align-items:center;gap:10px;margin:0 0 10px;font:600 21px/1.2 var(--serif)}
+.pcol h4 .ico{color:var(--rose)}
+.pcol dl{margin:0;display:grid;gap:0}
+.pcol dl div{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+.pcol dl div:last-child{border:0}
+.pcol dd{margin:0;font-weight:600;white-space:nowrap}
+.pcol dt small{display:block;color:var(--muted);font-size:12.5px}
+
+/* philosophy */
+.philo{background:var(--olive-dark);color:#EFEBDD;overflow:hidden}
+.philo .split{align-items:center}
+.philo img{border-radius:24px}
+.philo h2 em{color:#E7B7BF}
+.philo .lead{color:#D9D4C2}
+.philo .eyebrow{color:#C9CDA6}
+.msgs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:28px}
+.msgs div{border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:14px 16px;font:italic 500 19px/1.3 var(--serif)}
+.msgs div span{display:block}
+.sign{font-family:var(--script);font-size:40px;color:#E7B7BF;margin-top:22px;line-height:1}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:stretch}
+.vcard{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:30px;display:grid;gap:18px;align-content:start}
+.vrow{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.vrow .ic{width:44px;height:44px;border-radius:50%;background:var(--blush);color:var(--rose-deep);display:grid;place-items:center}
+.vrow b{display:block;font:600 20px/1.2 var(--serif)}
+.vrow p{color:var(--muted);font-size:15px}
+.visit .plate{border-radius:24px;overflow:hidden;position:relative;min-height:320px}
+.visit .plate img{width:100%;height:100%;object-fit:cover}
+.visit .plate .cap{position:absolute;left:14px;bottom:14px;background:rgba(48,54,26,.85);color:#fff;font-size:12px;padding:6px 10px;border-radius:999px}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:56px 0 110px;background:var(--paper)}
+footer .grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+footer h5{margin:0 0 12px;font:600 12.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--olive)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px}
+footer a{text-decoration:none;color:var(--muted)}
+footer a:hover{color:var(--rose-deep)}
+.soc{display:flex;gap:10px;margin-top:14px}
+.soc a{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--olive)}
+.legal{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+
+/* mobile dock */
+.dock{display:none}
+
+/* drawer */
+.scrim{position:fixed;inset:0;background:rgba(40,30,20,.4);opacity:0;pointer-events:none;transition:.25s;z-index:60}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(480px,100%);background:var(--bg);z-index:61;transform:translateX(102%);transition:transform .3s ease;display:flex;flex-direction:column;box-shadow:-20px 0 50px -20px rgba(0,0,0,.25)}
+body.qo .scrim{opacity:1;pointer-events:auto}
+body.qo .drawer{transform:none}
+body.qo{overflow:hidden}
+.dh{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-bottom:1px solid var(--line);background:var(--paper)}
+.dh h3{font-size:28px;display:flex;gap:10px;align-items:center}
+.dh h3 .ico{color:var(--rose)}
+.x{border:1px solid var(--line);background:var(--bg);width:40px;height:40px;border-radius:50%;display:grid;place-items:center}
+.db{padding:20px 22px 24px;overflow:auto;flex:1;display:grid;gap:22px;align-content:start}
+.db fieldset{border:0;margin:0;padding:0;display:grid;gap:10px}
+.db legend{display:flex;align-items:center;gap:10px;font:600 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--olive);margin-bottom:10px}
+.db legend i{font-style:normal;width:24px;height:24px;border-radius:50%;background:var(--olive);color:#fff;display:grid;place-items:center;font-size:12px;letter-spacing:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips .chip{font-size:14px;padding:8px 13px}
+.chips .chip .ico{width:16px;height:16px}
+.cart{display:grid;gap:8px}
+.cart:empty{display:none}
+.ci{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14.5px}
+.ci small{display:block;color:var(--muted);font-size:12.5px}
+.qty{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px}
+.qty button{border:0;background:none;width:30px;height:30px}
+.qty span{min-width:18px;text-align:center;font-weight:600}
+.rm{border:0;background:none;color:var(--muted);padding:4px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+label.fl{display:grid;gap:6px;font-size:13.5px;color:var(--muted)}
+.fl input,.fl select,.fl textarea{font:inherit;font-size:15.5px;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:11px 13px;width:100%}
+.fl input:focus,.fl select:focus,.fl textarea:focus,.wait input:focus{outline:2px solid var(--rose);outline-offset:1px}
+.fl textarea{min-height:76px;resize:vertical}
+.upload{display:flex;align-items:center;gap:10px;border:1px dashed #d4bfae;border-radius:12px;padding:12px 14px;background:var(--paper);font-size:14px;color:var(--muted);cursor:pointer}
+.upload .ico{color:var(--rose)}
+.upload input{display:none}
+.df{border-top:1px solid var(--line);background:var(--paper);padding:14px 22px 18px;display:grid;gap:10px}
+.df .sum{font-size:13.5px;color:var(--muted)}
+.df .row{display:grid;grid-template-columns:1fr auto auto;gap:8px}
+.df .icon-btn{width:48px;height:48px;padding:0;border-radius:50%}
+.err{color:var(--rose-deep);font-size:13.5px;min-height:1em}
+.done{display:none;text-align:center;padding:40px 10px;gap:12px;justify-items:center}
+.done .ic{width:72px;height:72px;border-radius:50%;background:var(--sage);color:var(--olive);display:grid;place-items:center}
+.done .ic .ico{width:34px;height:34px}
+.drawer.sent .db,.drawer.sent .df{display:none}
+.drawer.sent .done{display:grid}
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);background:var(--olive-dark);color:#fff;padding:11px 18px;border-radius:999px;font-size:14px;opacity:0;transition:.25s;z-index:70;pointer-events:none;display:flex;gap:8px;align-items:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1080px){
+  nav.main{display:none}
+  .burger{display:inline-flex;margin-left:auto}
+  .mnav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);padding:10px 16px 18px}
+  .mnav.open{display:grid}
+  .mnav a{padding:12px 4px;border-bottom:1px solid var(--line);text-decoration:none;display:flex;gap:12px;align-items:center}
+  .mnav a .ico{color:var(--rose)}
+  .tiles{grid-template-columns:repeat(3,1fr)}
+  .vals{grid-template-columns:repeat(3,1fr)}
+  .val:nth-child(4){border-left:0}
+  .val:nth-child(n+4){border-top:1px solid var(--line)}
+  .items,.courses,.pgrid{grid-template-columns:repeat(2,1fr)}
+  .products{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+  .sec{padding:72px 0}
+  .hero-grid,.split,.loyal,.visit{grid-template-columns:1fr}
+  .hero-art{order:-1;max-width:620px;justify-self:center}
+  .hero-copy{text-align:center;justify-items:center;display:grid}
+  .hero-copy .orn{margin-inline:auto;width:100%}
+  .hero .ctas,.trust{justify-content:center}
+  .svcs{grid-template-columns:repeat(2,1fr)}
+  footer .grid{grid-template-columns:1fr 1fr}
+  .loyal .imgs{min-height:0;display:grid;gap:14px}
+  .loyal .imgs img{position:static;width:100%}
+  .header-qo{display:none!important}
+  .dock{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:8px;position:fixed;left:10px;right:10px;bottom:10px;z-index:45;background:rgba(255,253,250,.96);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:999px;padding:6px;box-shadow:0 10px 30px -10px rgba(0,0,0,.25)}
+  .dock a,.dock button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border:0;background:none;text-decoration:none;font-size:11.5px;color:var(--olive);padding:6px 0;border-radius:999px;position:relative}
+  .dock .ico{width:20px;height:20px}
+  .dock .main-a{background:var(--rose);color:#fff;flex-direction:row;gap:8px;font-size:14.5px;font-weight:500}
+  .dock .count{top:2px;right:16px;border-color:var(--rose)}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .topbar .hide-s{display:none}
+  .brand small{display:none}
+  header.site .wrap{gap:10px}
+  .tiles{grid-template-columns:repeat(2,1fr)}
+  .vals{grid-template-columns:1fr 1fr}
+  .val{border-left:0!important;border-top:1px solid var(--line)}
+  .val:nth-child(-n+2){border-top:0}
+  .val:nth-child(even){border-left:1px solid var(--line)!important}
+  .val:last-child{grid-column:1/-1;border-left:0!important}
+  .svcs,.items,.courses,.pgrid,.msgs{grid-template-columns:1fr}
+  .items{grid-template-columns:1fr 1fr;gap:12px}
+  .item .ph .ico{width:64px;height:64px}
+  .item h4{font-size:19px}
+  .item .row{flex-direction:column;align-items:stretch}
+  .prod-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:8px;margin-right:-16px;padding-right:16px}
+  .prod{flex:0 0 62%;scroll-snap-align:start}
+  .item .st{display:none}
+  .add{padding:8px 10px;font-size:13px}
+  .quick-box{padding:18px}
+  .f2{grid-template-columns:1fr}
+  footer .grid{grid-template-columns:1fr}
+  .wait form{flex-direction:column;max-width:none}
+  .prow{grid-template-columns:auto 1fr auto auto}
+  .prow .fill{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- ICONS -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-butterfly" viewBox="0 0 24 24"><path d="M12 8v10"/><path d="M12 9.5C11 6 8 4 5.2 4 3.3 4 3 6.8 4 8.8s3 3.2 5.2 3.2C7 12 5 14 6 16s3.3 2 5-.2c.7-1 1-2 1-3"/><path d="M12 9.5C13 6 16 4 18.8 4c1.9 0 2.2 2.8 1.2 4.8s-3 3.2-5.2 3.2c2.2 0 4.2 2 3.2 4s-3.3 2-5-.2c-.7-1-1-2-1-3"/><path d="M12 8 10.5 5.5M12 8l1.5-2.5"/></symbol>
+  <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></symbol>
+  <symbol id="i-hanger" viewBox="0 0 24 24"><path d="M10 6a2 2 0 1 1 2.6 1.9c-.4.1-.6.5-.6.9V10"/><path d="M12 10 2.8 16.6c-.7.5-.4 1.4.5 1.4h17.4c.9 0 1.2-.9.5-1.4z"/></symbol>
+  <symbol id="i-needle" viewBox="0 0 24 24"><path d="M3 21 17.5 6.5"/><path d="M16 5.5a2.1 2.1 0 0 1 3 3l-1 1-3-3z"/><path d="M3 21c2-3 5-2 7-4s0-5 3-6"/></symbol>
+  <symbol id="i-zip" viewBox="0 0 24 24"><path d="M12 2v9"/><path d="M10 4h2M12 6h2M10 8h2"/><rect x="9" y="11" width="6" height="5" rx="1.5"/><path d="M12 16v6"/></symbol>
+  <symbol id="i-ruler" viewBox="0 0 24 24"><path d="M3 15 15 3l6 6L9 21z"/><path d="m7 11 2 2M10 8l2 2M13 5l2 2M5 13l2 2"/></symbol>
+  <symbol id="i-dress" viewBox="0 0 24 24"><path d="M9 2v3l-1 3 2 2-5 12h14l-5-12 2-2-1-3V2"/><path d="M10 10h4"/></symbol>
+  <symbol id="i-mannequin" viewBox="0 0 24 24"><path d="M12 2v2"/><path d="M8 5c2 1 6 1 8 0 0 4-1 6-1 9 0 1.5.7 2.5 1 3H8c.3-.5 1-1.5 1-3 0-3-1-5-1-9z"/><path d="M12 17v4M9 21h6"/></symbol>
+  <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1 0 1.5-.8 1.5-1.5 0-.5-.3-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-.9.7-1.6 1.6-1.6H16a5 5 0 0 0 5-5c0-4-4-7.5-9-7.5z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/><path d="M22 9v5"/></symbol>
+  <symbol id="i-recycle" viewBox="0 0 24 24"><path d="M7 19H4.8a1.8 1.8 0 0 1-1.6-2.7L7.2 9.5"/><path d="M11 19h8.2a1.8 1.8 0 0 0 1.6-2.7l-1.2-2.1"/><path d="m14 16-3 3 3 3"/><path d="M8.3 13.6 7.2 9.5 3.1 10.6"/><path d="m9.3 5.6 1.1-1.9a1.8 1.8 0 0 1 3.1 0l3.9 6.7"/><path d="m13.4 9.8 4.1 1.1 1.1-4.1"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0 1 12 7.2a4.2 4.2 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h2M14 14h2M8 18h2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/><path d="M19 3v4M17 5h4"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2 21c0-3 1.9-5.4 5.2-6.1"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M16 3.1a4 4 0 0 1 0 7.8M21 21v-2a4 4 0 0 0-3-3.9"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-msg" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><path d="m22 8-6 4 6 4V8z"/><rect x="2" y="6" width="14" height="12" rx="2"/></symbol>
+  <symbol id="i-hat" viewBox="0 0 24 24"><path d="M2 16.5c0 1.6 4.5 3 10 3s10-1.4 10-3c0-.9-1.4-1.6-3.6-2.1"/><path d="M6 14.5C6 9 8.5 5.5 12 5.5S18 9 18 14.5c0 1-2.7 1.8-6 1.8s-6-.8-6-1.8z"/><path d="M6.3 12.5c3.6 1.2 7.8 1.2 11.4 0"/></symbol>
+  <symbol id="i-coat" viewBox="0 0 24 24"><path d="M9 2.5 12 5l3-2.5 4.5 2.2 1 15.3H17V11"/><path d="M9 2.5 4.5 4.7l-1 15.3H7V11"/><path d="M7 20v1.5h10V20M12 5v16.5"/><path d="M9.5 10h.01M9.5 14h.01"/></symbol>
+  <symbol id="i-spool" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="3" rx="1"/><rect x="6" y="18.5" width="12" height="3" rx="1"/><path d="M8 5.5v13M16 5.5v13M8 8.5l8 2M8 12.5l8 2"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/><path d="M9 7h7"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+</svg>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><svg class="ico"><use href="#i-pin"/></svg>Bežigrad 6, Ljubljana <span class="hide-s">&nbsp;·&nbsp;<a href="tel:+38669304944"><svg class="ico"><use href="#i-phone"/></svg> 069 304 944</a></span></span>
+    <span class="hide-s"><svg class="ico"><use href="#i-sparkle"/></svg><span lang="sl">Predogled · cene in programi še niso potrjeni</span><span lang="en">Preview · prices and programmes not yet confirmed</span></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Ulanni">
+      <img class="bfly" src="img/butterfly.webp" alt="" width="44" height="37">
+      <span><b>Ulanni</b><small lang="sl">Hiša ponovne uporabe</small><small lang="en">House of Reuse</small></span>
+    </a>
+    <nav class="main" aria-label="Glavni meni">
+      <a href="#storitve"><span lang="sl">Storitve</span><span lang="en">Services</span></a>
+      <a href="#butik"><span lang="sl">Butik</span><span lang="en">Boutique</span></a>
+      <a href="#sivalnica"><span lang="sl">Šivalnica</span><span lang="en">Alterations</span></a>
+      <a href="#stil"><span lang="sl">Stil</span><span lang="en">Style</span></a>
+      <a href="#ucilnica"><span lang="sl">Učilnica</span><span lang="en">Academy</span></a>
+      <a href="#cenik"><span lang="sl">Cenik</span><span lang="en">Prices</span></a>
+      <a href="#obisk"><span lang="sl">Obisk</span><span lang="en">Visit</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Jezik / Language">
+      <button type="button" data-lang="sl" aria-pressed="true">SL</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <button class="btn btn-rose btn-sm qo-btn header-qo" type="button" data-open-qo>
+      <svg class="ico"><use href="#i-bag"/></svg><span lang="sl">Hitro naročilo</span><span lang="en">Quick order</span><span class="count" data-count></span>
+    </button>
+    <button class="burger" type="button" aria-label="Meni" aria-expanded="false"><svg class="ico"><use href="#i-menu"/></svg></button>
+  </div>
+  <nav class="mnav" aria-label="Mobilni meni">
+    <a href="#storitve"><svg class="ico"><use href="#i-sparkle"/></svg><span lang="sl">Storitve</span><span lang="en">Services</span></a>
+    <a href="#butik"><svg class="ico"><use href="#i-hanger"/></svg><span lang="sl">Butik</span><span lang="en">Boutique</span></a>
+    <a href="#sivalnica"><svg class="ico"><use href="#i-needle"/></svg><span lang="sl">Šivalnica</span><span lang="en">Alterations</span></a>
+    <a href="#stil"><svg class="ico"><use href="#i-palette"/></svg><span lang="sl">Stilsko svetovanje</span><span lang="en">Style consulting</span></a>
+    <a href="#ucilnica"><svg class="ico"><use href="#i-cap"/></svg><span lang="sl">Spletna učilnica</span><span lang="en">Online academy</span></a>
+    <a href="#cenik"><svg class="ico"><use href="#i-book"/></svg><span lang="sl">Cenik</span><span lang="en">Prices</span></a>
+    <a href="#obisk"><svg class="ico"><use href="#i-pin"/></svg><span lang="sl">Obisk in kontakt</span><span lang="en">Visit & contact</span></a>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">Bežigrad 6 · Ljubljana</span>
+      <h1><span class="sr">Ulanni – </span><span lang="sl">Hiša <em>ponovne uporabe</em></span><span lang="en">A house <em>of reuse</em></span></h1>
+      <div class="orn" aria-hidden="true"><i></i><svg class="ico"><use href="#i-butterfly"/></svg><i></i></div>
+      <p class="hero-script"><span lang="sl">Bodi svoj metulj.</span><span lang="en">Be your own butterfly.</span></p>
+      <p class="lead"><span lang="sl">Rabljena in na novo zamišljena oblačila, šivalnica za popravila in prilagoditve, stilsko svetovanje in spletna učilnica — vse pod eno streho na Bežigradu.</span><span lang="en">Pre-loved and reimagined clothing, an alterations studio, personal styling and an online academy — all under one roof in Bežigrad, Ljubljana.</span></p>
+      <div class="ctas">
+        <button class="btn btn-olive" type="button" data-open-qo><svg class="ico"><use href="#i-bag"/></svg><span lang="sl">Hitro naročilo</span><span lang="en">Quick order</span></button>
+        <a class="btn btn-line" href="#storitve"><span lang="sl">Razišči ponudbo</span><span lang="en">Explore</span><svg class="ico"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="trust">
+        <span><svg class="ico"><use href="#i-camera"/></svg><span lang="sl">Okvirna ocena po fotografiji</span><span lang="en">Estimate from a photo</span></span>
+        <span><svg class="ico"><use href="#i-hanger"/></svg><span lang="sl">Pomerjanje v trgovini</span><span lang="en">Try on in store</span></span>
+        <span><svg class="ico"><use href="#i-ruler"/></svg><span lang="sl">Prilagoditev po meri</span><span lang="en">Tailored to fit</span></span>
+      </div>
+    </div>
+    <figure class="hero-art">
+      <img src="img/banner-h.webp" width="1003" height="815" alt="Ulanni – Lepo ostane. Novo zaživi. Moda, šiviljstvo, preobrazbe, trgovina, stilska svetovanja, popravila oblačil in šivanje.">
+      <figcaption lang="en">Beauty stays. New comes alive. · Fashion · Tailoring · Makeovers · Repairs</figcaption>
+    </figure>
+  </div>
+
+  <!-- quick service tiles -->
+  <div class="wrap quick">
+    <div class="quick-box">
+      <div class="quick-top">
+        <div><span class="eyebrow"><span lang="sl">Hitro naročanje</span><span lang="en">Quick ordering</span></span>
+        <h3 style="margin-top:8px"><span lang="sl">Kaj potrebuješ danes?</span><span lang="en">What do you need today?</span></h3></div>
+        <p><span lang="sl">En klik — izberi storitev, mi potrdimo termin.</span><span lang="en">One tap — pick a service, we confirm the time.</span></p>
+      </div>
+      <div class="tiles">
+        <button class="tile" type="button" data-qs="hem"><span class="ic"><svg class="ico"><use href="#i-scissors"/></svg></span><span lang="sl">Krajšanje</span><span lang="en">Hemming</span><small lang="sl">od 11,50 €</small><small lang="en">from €11.50</small></button>
+        <button class="tile" type="button" data-qs="zip"><span class="ic"><svg class="ico"><use href="#i-zip"/></svg></span><span lang="sl">Menjava zadrge</span><span lang="en">Zip replacement</span><small lang="sl">14,00 €</small><small lang="en">€14.00</small></button>
+        <button class="tile" type="button" data-qs="repair"><span class="ic"><svg class="ico"><use href="#i-needle"/></svg></span><span lang="sl">Popravilo</span><span lang="en">Repair</span><small lang="sl">od 12,00 €</small><small lang="en">from €12.00</small></button>
+        <button class="tile" type="button" data-qs="tryon"><span class="ic"><svg class="ico"><use href="#i-hanger"/></svg></span><span lang="sl">Pomerjanje kosa</span><span lang="en">Try-on visit</span><small lang="sl">brezplačno</small><small lang="en">free</small></button>
+        <button class="tile" type="button" data-qs="style"><span class="ic"><svg class="ico"><use href="#i-palette"/></svg></span><span lang="sl">Stilski posvet</span><span lang="en">Style session</span><small lang="sl">od 180 €</small><small lang="en">from €180</small></button>
+        <button class="tile" type="button" data-qs="course"><span class="ic"><svg class="ico"><use href="#i-spool"/></svg></span><span lang="sl">Tečaj šivanja</span><span lang="en">Sewing course</span><small lang="sl">120 €</small><small lang="en">€120</small></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="values" aria-label="Vrednote">
+  <div class="wrap vals">
+    <div class="val"><svg class="ico"><use href="#i-heart"/></svg><b lang="sl">Spoštovanje</b><b lang="en">Respect</b><p lang="sl">Do sebe, drugih ljudi, njihove zgodbe in dostojanstva.</p><p lang="en">For yourself, for others, their stories and dignity.</p></div>
+    <div class="val"><svg class="ico"><use href="#i-leaf"/></svg><b lang="sl">Trajnost</b><b lang="en">Sustainability</b><p lang="sl">Manj zavrženega. Več premišljenega.</p><p lang="en">Less thrown away. More thought through.</p></div>
+    <div class="val"><svg class="ico"><use href="#i-bulb"/></svg><b lang="sl">Ustvarjalnost</b><b lang="en">Creativity</b><p lang="sl">V vsakem kosu se skriva nova zgodba.</p><p lang="en">Every piece hides a new story.</p></div>
+    <div class="val"><svg class="ico"><use href="#i-people"/></svg><b lang="sl">Povezovanje</b><b lang="en">Connection</b><p lang="sl">Ljudje, ideje, izmenjava in skupnost.</p><p lang="en">People, ideas, exchange and community.</p></div>
+    <div class="val"><svg class="ico"><use href="#i-butterfly"/></svg><b lang="sl">Preobrazba</b><b lang="en">Transformation</b><p lang="sl">Nov pogled, osebni slog, notranji sijaj.</p><p lang="en">A new outlook, personal style, inner glow.</p></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec" id="storitve">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow"><span lang="sl">Storitve</span><span lang="en">Services</span></span>
+      <h2><span lang="sl">Kaj te pripelje <em>k nam?</em></span><span lang="en">What brings you <em>to us?</em></span></h2>
+      <p class="lead"><span lang="sl">Več kot trgovina. Nov pogled na modo, lepoto in ponovno uporabo.</span><span lang="en">More than a shop. A fresh look at fashion, beauty and reuse.</span></p>
+    </div>
+    <div class="svcs">
+      <article class="svc"><div class="pic"><img src="img/svc-sivanje.webp" alt="" loading="lazy"><span class="badge"><svg class="ico"><use href="#i-needle"/></svg></span></div><div class="body"><span class="num">01</span><h3 lang="sl">Šivanje in popravila</h3><h3 lang="en">Sewing & repairs</h3><p lang="sl">Tvojim oblačilom podarimo novo življenje. Krajšanje, zadrge, prilagoditve.</p><p lang="en">We give your clothes a new life. Hems, zips, fittings.</p><div class="foot"><span class="from" lang="sl">od 11,50 €</span><span class="from" lang="en">from €11.50</span><button class="add" type="button" data-qs="repair"><svg class="ico"><use href="#i-plus"/></svg><span lang="sl">Naroči</span><span lang="en">Order</span></button></div></div></article>
+      <article class="svc"><div class="pic"><img src="img/svc-stil.webp" alt="" loading="lazy"><span class="badge"><svg class="ico"><use href="#i-palette"/></svg></span></div><div class="body"><span class="num">02</span><h3 lang="sl">Stil in svetovanje</h3><h3 lang="en">Style & advice</h3><p lang="sl">Odkrij lepoto, ki je že v tebi. Barve, postava, osebni slog.</p><p lang="en">Discover the beauty already in you. Colours, shape, personal style.</p><div class="foot"><span class="from" lang="sl">od 180 €</span><span class="from" lang="en">from €180</span><button class="add" type="button" data-qs="style"><svg class="ico"><use href="#i-plus"/></svg><span lang="sl">Rezerviraj</span><span lang="en">Book</span></button></div></div></article>
+      <article class="svc"><div class="pic"><img src="img/svc-upcycling.webp" alt="" loading="lazy"><span class="badge"><svg class="ico"><use href="#i-recycle"/></svg></span></div><div class="body"><span class="num">03</span><h3 lang="sl">Upcycling in ustvarjanje</h3><h3 lang="en">Upcycling & making</h3><p lang="sl">Staro ni pozabljeno. Samo čaka na novo zgodbo.</p><p lang="en">Old isn't forgotten. It's just waiting for a new story.</p><div class="foot"><span class="from" lang="sl">od 15 €</span><span class="from" lang="en">from €15</span><button class="add" type="button" data-qs="upcycle"><svg class="ico"><use href="#i-plus"/></svg><span lang="sl">Vprašaj</span><span lang="en">Ask</span></button></div></div></article>
+      <article class="svc"><div class="pic"><img src="img/svc-preobrazba.webp" alt="" loading="lazy"><span class="badge"><svg class="ico"><use href="#i-butterfly"/></svg></span></div><div class="body"><span class="num">04</span><h3 lang="sl">Celostne preobrazbe</h3><h3 lang="en">Complete makeovers</h3><p lang="sl">Ne spreminjamo le videza. Stil, frizura, fotografije in samozavest.</p><p lang="en">Not just a new look. Style, hair, photos and confidence.</p><div class="foot"><span class="from" lang="sl">299 €</span><span class="from" lang="en">€299</span><button class="add" type="button" data-qs="makeover"><svg class="ico"><use href="#i-plus"/></svg><span lang="sl">Rezerviraj</span><span lang="en">Book</span></button></div></div></article>
+      <article class="svc"><div class="pic"><img src="img/svc-tecaji.webp" alt="" loading="lazy"><span class="badge"><svg class="ico"><use href="#i-spool"/></svg></span></div><div class="body"><span class="num">05</span><h3 lang="sl">Tečaji in delavnice</h3><h3 lang="en">Courses & workshops</h3><p lang="sl">Postani svoj mojster stila in šivanja — v ateljeju ali na spletu.</p><p lang="en">Become your own master of style and sewing — in the studio or online.</p><div class="foot"><span class="from" lang="sl">od 25 €</span><span class="from" lang="en">from €25</span><button class="add" type="button" data-qs="course"><svg class="ico"><use href="#i-plus"/></svg><span lang="sl">Prijava</span><span lang="en">Sign up</span></button></div></div></article>
+      <article class="svc"><div class="pic"><img src="img/svc-trgovina.webp" alt="" loading="lazy"><span class="badge"><svg class="ico"><use href="#i-hanger"/></svg></span></div><div class="body"><span class="num">06</span><h3 lang="sl">Trgovina ponovnega diha</h3><h3 lang="en">Second-breath boutique</h3><p lang="sl">Nov dom. Nova zgodba. Vintage, second hand in posebni kosi.</p><p lang="en">New home. New story. Vintage, second hand and special pieces.</p><div class="foot"><span class="from" lang="sl">od 3 €</span><span class="from" lang="en">from €3</span><a class="add" href="#butik"><svg class="ico"><use href="#i-arrow"/></svg><span lang="sl">Poglej kose</span><span lang="en">See pieces</span></a></div></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- BOUTIQUE -->
+<section class="sec boutique" id="butik">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow"><span lang="sl">Second hand & upcycling</span><span lang="en">Second hand & upcycling</span></span>
+      <h2><span lang="sl">Oblačila <em>z zgodbo</em></span><span lang="en">Clothes <em>with a story</em></span></h2>
+      <p class="lead"><span lang="sl">Kosi, ki so prelepi, da bi jih pozabili. Rezerviraj pomerjanje — po želji jih prilagodimo prav tebi.</span><span lang="en">Pieces too lovely to forget. Reserve a try-on — we can tailor them just for you.</span></p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter">
+      <button class="chip" type="button" data-f="all" aria-pressed="true"><span lang="sl">Vse</span><span lang="en">All</span></button>
+      <button class="chip" type="button" data-f="dress" aria-pressed="false"><svg class="ico"><use href="#i-dress"/></svg><span lang="sl">Obleke</span><span lang="en">Dresses</span></button>
+      <button class="chip" type="button" data-f="coat" aria-pressed="false"><svg class="ico"><use href="#i-coat"/></svg><span lang="sl">Plašči</span><span lang="en">Coats</span></button>
+      <button class="chip" type="button" data-f="acc" aria-pressed="false"><svg class="ico"><use href="#i-hat"/></svg><span lang="sl">Dodatki</span><span lang="en">Accessories</span></button>
+    </div>
+    <div class="items" id="items"></div>
+    <p class="note" style="margin-top:16px"><span lang="sl">Vzorčni kosi za predstavitev, ne dejanska zaloga.</span><span lang="en">Sample pieces for the preview, not actual stock.</span></p>
+
+    <div class="products">
+      <div class="sec-head" style="margin:0">
+        <span class="eyebrow"><span lang="sl">Ulanni papirnica</span><span lang="en">Ulanni stationery</span></span>
+        <h2 style="font-size:clamp(30px,3.6vw,42px)"><span lang="sl">Bodi svoj <em>metulj.</em></span><span lang="en">Be your own <em>butterfly.</em></span></h2>
+        <p class="lead" style="font-size:16px"><span lang="sl">Planer, beležnica in modni koledar 2027 — za tvoje cilje, termine in navdih. Oddaj prednaročilo, obvestimo te, ko so na voljo.</span><span lang="en">Planner, notebook and fashion calendar 2027 — for your goals, appointments and inspiration. Pre-order and we'll let you know when they arrive.</span></p>
+      </div>
+      <div class="prod-grid" id="prods"></div>
+    </div>
+  </div>
+</section>
+
+<!-- SEWING -->
+<section class="sec" id="sivalnica">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow"><span lang="sl">Šivalnica</span><span lang="en">Alterations studio</span></span>
+      <h2 style="margin-top:14px"><span lang="sl">Majhen šiv. <em>Velika razlika.</em></span><span lang="en">A small stitch. <em>A big difference.</em></span></h2>
+      <p class="lead" style="margin-top:14px"><span lang="sl">Najbolj trajnostno oblačilo je tisto, ki ti spet pristaja.</span><span lang="en">The most sustainable garment is the one that fits you again.</span></p>
+      <div class="steps">
+        <div class="step"><span class="ic"><svg class="ico"><use href="#i-camera"/></svg></span><div><b lang="sl">1 · Prinesi ali fotografiraj</b><b lang="en">1 · Bring it or snap it</b><p lang="sl">Pokaži nam oblačilo in povej, kaj želiš spremeniti. Fotografijo lahko dodaš že v naročilu.</p><p lang="en">Show us the garment and tell us what to change. You can attach a photo to your order.</p></div></div>
+        <div class="step"><span class="ic"><svg class="ico"><use href="#i-ruler"/></svg></span><div><b lang="sl">2 · Skupaj izberemo rešitev</b><b lang="en">2 · We choose together</b><p lang="sl">Pomerimo, označimo in se dogovorimo za ceno in rok.</p><p lang="en">We fit, mark and agree on price and timing.</p></div></div>
+        <div class="step"><span class="ic"><svg class="ico"><use href="#i-butterfly"/></svg></span><div><b lang="sl">3 · Nosi ga znova</b><b lang="en">3 · Wear it again</b><p lang="sl">Ob prevzemu pomeriš in tvoja zgodba se nadaljuje.</p><p lang="en">Try it on at pick-up and your story continues.</p></div></div>
+      </div>
+    </div>
+    <div class="plist">
+      <h3><svg class="ico"><use href="#i-scissors"/></svg><span lang="sl">Naroči v enem kliku</span><span lang="en">Order in one tap</span></h3>
+      <div class="prow"><svg class="ico"><use href="#i-scissors"/></svg><span lang="sl">Krajšanje hlač / krila</span><span lang="en">Hemming trousers / skirt</span><span class="fill"></span><b>11,50 €</b><button class="add" type="button" data-qs="hem"><svg class="ico"><use href="#i-plus"/></svg></button></div>
+      <div class="prow"><svg class="ico"><use href="#i-scissors"/></svg><span lang="sl">Krajšanje z originalnim robom</span><span lang="en">Hemming with original hem</span><span class="fill"></span><b>15,00 €</b><button class="add" type="button" data-qs="hemorig"><svg class="ico"><use href="#i-plus"/></svg></button></div>
+      <div class="prow"><svg class="ico"><use href="#i-dress"/></svg><span lang="sl">Elegantne hlače / krilo</span><span lang="en">Tailored trousers / skirt</span><span class="fill"></span><b>17,00 €</b><button class="add" type="button" data-qs="hemfine"><svg class="ico"><use href="#i-plus"/></svg></button></div>
+      <div class="prow"><svg class="ico"><use href="#i-zip"/></svg><span lang="sl">Menjava zadrge</span><span lang="en">Zip replacement</span><span class="fill"></span><b>14,00 €</b><button class="add" type="button" data-qs="zip"><svg class="ico"><use href="#i-plus"/></svg></button></div>
+      <div class="prow"><svg class="ico"><use href="#i-needle"/></svg><span lang="sl">Popravila, prešivanje</span><span lang="en">Repairs, restitching</span><span class="fill"></span><b><span lang="sl">od</span><span lang="en">from</span> 12,00 €</b><button class="add" type="button" data-qs="repair"><svg class="ico"><use href="#i-plus"/></svg></button></div>
+      <div class="prow"><svg class="ico"><use href="#i-ruler"/></svg><span lang="sl">Prilagoditve po meri</span><span lang="en">Custom fitting</span><span class="fill"></span><b><span lang="sl">od</span><span lang="en">from</span> 13,00 €</b><button class="add" type="button" data-qs="fit"><svg class="ico"><use href="#i-plus"/></svg></button></div>
+      <p class="note" style="margin-top:12px"><span lang="sl">Cene iz predloge — Ulanni jih potrdi pred objavo.</span><span lang="en">Prices from the draft — to be confirmed by Ulanni before launch.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- STYLE -->
+<section class="sec style" id="stil">
+  <div class="wrap split">
+    <div>
+      <img class="cardimg" src="img/card-osebna.webp" alt="Ulanni – Moja osebna karta: barvni tip, priporočene barve, mere" loading="lazy">
+      <div class="quiz" id="quiz" aria-live="polite"></div>
+    </div>
+    <div>
+      <span class="eyebrow"><span lang="sl">Stilsko svetovanje</span><span lang="en">Style consulting</span></span>
+      <h2 style="margin-top:14px"><span lang="sl">Odkrij, kaj ti <em>res pristaja</em></span><span lang="en">Find what <em>truly suits you</em></span></h2>
+      <p class="lead" style="margin-top:14px"><span lang="sl">Skupaj pogledamo tvoje barve, postavo in način življenja — vse zapišemo v tvojo osebno karto, da znaš izbirati tudi brez nas.</span><span lang="en">We look at your colours, shape and lifestyle together — and note it all on your personal card, so you can choose well on your own.</span></p>
+      <div class="offers">
+        <div class="offer"><svg class="ico"><use href="#i-palette"/></svg><div><b lang="sl">Stilsko svetovanje</b><b lang="en">Style session</b><p lang="sl">Osebni posvet o barvah, krojih in kombinacijah · 1 h</p><p lang="en">One-to-one on colours, cuts and outfits · 1 h</p></div></div>
+        <div class="offer"><svg class="ico"><use href="#i-hanger"/></svg><div><b lang="sl">Stilska preobrazba</b><b lang="en">Style makeover</b><p lang="sl">Od pregleda garderobe do novih kombinacij, tudi iz druge roke.</p><p lang="en">From a wardrobe review to new outfits, second hand included.</p></div></div>
+        <div class="offer"><svg class="ico"><use href="#i-sparkle"/></svg><div><b lang="sl">Celostna preobrazba</b><b lang="en">Complete makeover</b><p lang="sl">Frizura, stil in fotografije: nov videz, v katerem se prepoznaš.</p><p lang="en">Hair, style and photos: a new look that still feels like you.</p></div></div>
+      </div>
+      <button class="btn btn-olive" type="button" data-qs="style"><svg class="ico"><use href="#i-cal"/></svg><span lang="sl">Rezerviraj posvet</span><span lang="en">Book a session</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- LOYALTY -->
+<section class="sec" id="kartica">
+  <div class="wrap loyal">
+    <div class="imgs">
+      <img src="img/card-zaupanje.webp" alt="Ulanni – Kartica zaupanja z 12 polji za žige" loading="lazy">
+      <img src="img/card-termin.webp" alt="Ulanni – kartica Moj termin" loading="lazy">
+    </div>
+    <div>
+      <span class="eyebrow"><span lang="sl">Kartica zaupanja</span><span lang="en">Loyalty card</span></span>
+      <h2 style="margin-top:14px"><span lang="sl">Hvala, ker daješ stvarem <em>novo življenje.</em></span><span lang="en">Thank you for giving things <em>a new life.</em></span></h2>
+      <ul class="perks">
+        <li><svg class="ico"><use href="#i-star"/></svg><span lang="sl">En žig za vsak obisk, popravilo ali nakup</span><span lang="en">One stamp per visit, repair or purchase</span></li>
+        <li><svg class="ico"><use href="#i-gift"/></svg><span lang="sl">Po 12 zbranih žigih prejmeš darilo</span><span lang="en">Collect 12 stamps and receive a gift</span></li>
+        <li><svg class="ico"><use href="#i-cal"/></svg><span lang="sl">Kartica »Moj termin« — da ne pozabiš na prevzem</span><span lang="en">A “My appointment” card — so you never miss a pick-up</span></li>
+      </ul>
+      <button class="btn btn-rose" type="button" data-open-qo><svg class="ico"><use href="#i-bag"/></svg><span lang="sl">Začni zbirati</span><span lang="en">Start collecting</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ACADEMY -->
+<section class="sec" id="ucilnica" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow"><span lang="sl">Spletna učilnica</span><span lang="en">Online academy</span></span>
+      <h2><span lang="sl">Nauči se nositi <em>svojo podobo</em></span><span lang="en">Learn to wear <em>your own style</em></span></h2>
+      <p class="lead"><span lang="sl">Šivanje, barve, kroji in slog. Učiš se doma, v svojem ritmu, s koraki in nasveti iz ateljeja Ulanni.</span><span lang="en">Sewing, colour, cut and style. Learn at home, at your own pace, with steps and tips from the Ulanni studio.</span></p>
+    </div>
+    <div class="courses">
+      <div class="course"><span class="ic"><svg class="ico"><use href="#i-spool"/></svg></span><span class="soon"><span lang="sl">KMALU</span><span lang="en">SOON</span></span><h3 lang="sl">Tečaji šivanja</h3><h3 lang="en">Sewing courses</h3><ul><li><svg class="ico"><use href="#i-check"/></svg><span lang="sl">Šivalni stroj in osnovni šivi</span><span lang="en">Machine basics and stitches</span></li><li><svg class="ico"><use href="#i-check"/></svg><span lang="sl">Krajšanje in menjava zadrge</span><span lang="en">Hemming and zips</span></li><li><svg class="ico"><use href="#i-check"/></svg><span lang="sl">Kroji in upcycling</span><span lang="en">Patterns and upcycling</span></li></ul><span class="price">120 €</span></div>
+      <div class="course"><span class="ic"><svg class="ico"><use href="#i-palette"/></svg></span><span class="soon"><span lang="sl">KMALU</span><span lang="en">SOON</span></span><h3 lang="sl">Spoznaj svoj slog</h3><h3 lang="en">Know your style</h3><ul><li><svg class="ico"><use href="#i-check"/></svg><span lang="sl">Barve, ki te poživijo</span><span lang="en">Colours that light you up</span></li><li><svg class="ico"><use href="#i-check"/></svg><span lang="sl">Postava, kroji in modeli</span><span lang="en">Body shape, cuts and styles</span></li><li><svg class="ico"><use href="#i-check"/></svg><span lang="sl">Tvoja garderoba</span><span lang="en">Your wardrobe</span></li></ul><span class="price" lang="sl">cena kmalu</span><span class="price" lang="en">price soon</span></div>
+      <div class="course"><span class="ic"><svg class="ico"><use href="#i-cap"/></svg></span><span class="soon"><span lang="sl">KMALU</span><span lang="en">SOON</span></span><h3 lang="sl">Izobraževanje za stilista</h3><h3 lang="en">Stylist training</h3><ul><li><svg class="ico"><use href="#i-check"/></svg><span lang="sl">Barvna analiza in proporci</span><span lang="en">Colour analysis and proportion</span></li><li><svg class="ico"><use href="#i-check"/></svg><span lang="sl">Pogovor s stranko</span><span lang="en">Working with clients</span></li><li><svg class="ico"><use href="#i-check"/></svg><span lang="sl">Nakupovanje iz druge roke</span><span lang="en">Second-hand sourcing</span></li></ul><span class="price" lang="sl">cena kmalu</span><span class="price" lang="en">price soon</span></div>
+      <div class="course"><span class="ic"><svg class="ico"><use href="#i-video"/></svg></span><span class="soon"><span lang="sl">KMALU</span><span lang="en">SOON</span></span><h3 lang="sl">Svetovanje na daljavo</h3><h3 lang="en">Remote styling</h3><ul><li><svg class="ico"><use href="#i-check"/></svg><span lang="sl">Pregled garderobe prek videoklica</span><span lang="en">Wardrobe review by video call</span></li><li><svg class="ico"><use href="#i-check"/></svg><span lang="sl">Tvoje barve in kombinacije</span><span lang="en">Your colours and outfits</span></li><li><svg class="ico"><use href="#i-check"/></svg><span lang="sl">Načrt naslednjih korakov</span><span lang="en">A plan for next steps</span></li></ul><span class="price" lang="sl">cena kmalu</span><span class="price" lang="en">price soon</span></div>
+    </div>
+    <div class="wait">
+      <div style="display:flex;gap:14px;align-items:center"><svg class="ico" style="width:30px;height:30px"><use href="#i-mail"/></svg><div><b style="font:600 22px/1.2 var(--serif)"><span lang="sl">Bodi med prvimi</span><span lang="en">Be among the first</span></b><p style="font-size:14px;opacity:.85"><span lang="sl">Sporočimo ti, ko se učilnica odpre.</span><span lang="en">We'll tell you when the academy opens.</span></p></div></div>
+      <form id="waitForm"><input type="email" required data-ph-sl="Tvoj e-naslov" data-ph-en="Your email" placeholder="Tvoj e-naslov" aria-label="E-pošta"><button class="btn" type="submit"><span lang="sl">Prijavi me</span><span lang="en">Notify me</span></button></form>
+    </div>
+  </div>
+</section>
+
+<!-- PRICES -->
+<section class="sec" id="cenik" style="background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow"><span lang="sl">Cenik</span><span lang="en">Price list</span></span>
+      <h2><span lang="sl">Jasne <em>cene</em></span><span lang="en">Clear <em>prices</em></span></h2>
+    </div>
+    <div class="pgrid">
+      <div class="pcol"><h4><svg class="ico"><use href="#i-needle"/></svg><span lang="sl">Šiviljske storitve</span><span lang="en">Tailoring</span></h4><dl>
+        <div><dt lang="sl">Krajšanje hlač / krila</dt><dt lang="en">Hemming trousers / skirt</dt><dd>11,50 €</dd></div>
+        <div><dt lang="sl">Z originalnim robom</dt><dt lang="en">With original hem</dt><dd>15,00 €</dd></div>
+        <div><dt lang="sl">Elegantne hlače / krilo</dt><dt lang="en">Tailored trousers / skirt</dt><dd>17,00 €</dd></div>
+        <div><dt lang="sl">Popravila in prilagoditve</dt><dt lang="en">Repairs and fitting</dt><dd><span lang="sl">od</span><span lang="en">from</span> 13,00 €</dd></div>
+        <div><dt lang="sl">Menjava zadrge</dt><dt lang="en">Zip replacement</dt><dd>14,00 €</dd></div>
+        <div><dt lang="sl">Popravila, prešivanje</dt><dt lang="en">Repairs, restitching</dt><dd><span lang="sl">od</span><span lang="en">from</span> 12,00 €</dd></div>
+      </dl></div>
+      <div class="pcol"><h4><svg class="ico"><use href="#i-palette"/></svg><span lang="sl">Stil & preobrazbe</span><span lang="en">Style & makeovers</span></h4><dl>
+        <div><dt><span lang="sl">Stilsko svetovanje</span><span lang="en">Style session</span><small>1 h</small></dt><dd><span lang="sl">od</span><span lang="en">from</span> 180,00 €</dd></div>
+        <div><dt lang="sl">Stilska preobrazba</dt><dt lang="en">Style makeover</dt><dd><span lang="sl">od</span><span lang="en">from</span> 180,00 €</dd></div>
+        <div><dt><span lang="sl">Celostna preobrazba</span><span lang="en">Complete makeover</span><small lang="sl">frizura, stil, fotografije</small><small lang="en">hair, style, photos</small></dt><dd>299,00 €</dd></div>
+      </dl></div>
+      <div class="pcol"><h4><svg class="ico"><use href="#i-cap"/></svg><span lang="sl">Tečaji</span><span lang="en">Courses</span></h4><dl>
+        <div><dt lang="sl">Začetni tečaj šivanja</dt><dt lang="en">Beginner sewing</dt><dd>120,00 €</dd></div>
+        <div><dt lang="sl">Nadaljevalni tečaj</dt><dt lang="en">Advanced sewing</dt><dd>120,00 €</dd></div>
+        <div><dt lang="sl">Kreativne delavnice</dt><dt lang="en">Creative workshops</dt><dd><span lang="sl">od</span><span lang="en">from</span> 25,00 €</dd></div>
+      </dl></div>
+      <div class="pcol"><h4><svg class="ico"><use href="#i-hanger"/></svg><span lang="sl">Second hand</span><span lang="en">Second hand</span></h4><dl>
+        <div><dt lang="sl">Oblačila z zgodbo</dt><dt lang="en">Clothes with a story</dt><dd><span lang="sl">od</span><span lang="en">from</span> 3,00 €</dd></div>
+        <div><dt lang="sl">Posebni kosi</dt><dt lang="en">Special pieces</dt><dd><span lang="sl">od</span><span lang="en">from</span> 10,00 €</dd></div>
+        <div><dt lang="sl">Upcycling, nova podoba</dt><dt lang="en">Upcycled pieces</dt><dd><span lang="sl">od</span><span lang="en">from</span> 15,00 €</dd></div>
+      </dl></div>
+    </div>
+    <p class="note" style="text-align:center;margin-top:18px"><span lang="sl">Cene so vzete iz predloge in jih Ulanni potrdi pred objavo.</span><span lang="en">Prices are taken from the draft and will be confirmed by Ulanni before launch.</span></p>
+  </div>
+</section>
+
+<!-- PHILOSOPHY -->
+<section class="sec philo" id="filozofija">
+  <div class="wrap split">
+    <img src="img/about-lady.webp" alt="Ulanni – ilustracija: dama z vrtnico, šivalni stroj in Ljubljana" loading="lazy">
+    <div>
+      <span class="eyebrow"><span lang="sl">Naša filozofija</span><span lang="en">Our philosophy</span></span>
+      <h2 style="margin-top:14px"><span lang="sl">Lepota ne potrebuje <em>vedno novega.</em></span><span lang="en">Beauty doesn't always <em>need new.</em></span></h2>
+      <p class="lead" style="margin-top:16px"><span lang="sl">Včasih potrebuje le drugačen pogled, malo ustvarjalnosti in novo priložnost. Oblačilom, predmetom in zgodbam dajemo novo življenje — ULANNI je nit, ki povezuje lepoto, ljudi in odgovornost do planeta.</span><span lang="en">Sometimes it just needs a different view, a little creativity and a new chance. We give clothes, objects and stories a new life — ULANNI is the thread connecting beauty, people and care for the planet.</span></p>
+      <div class="msgs">
+        <div><span lang="sl">Ne zavrzi.</span><span lang="en">Don't discard.</span><span lang="sl">Odkrij novo možnost.</span><span lang="en">Discover a new option.</span></div>
+        <div><span lang="sl">Ne išči popolnosti.</span><span lang="en">Don't chase perfection.</span><span lang="sl">Odkrij svoj slog.</span><span lang="en">Discover your style.</span></div>
+        <div><span lang="sl">Ne kupuj samo stvari.</span><span lang="en">Don't just buy things.</span><span lang="sl">Izberi zgodbo.</span><span lang="en">Choose a story.</span></div>
+        <div><span lang="sl">Ne spreminjaj le videza.</span><span lang="en">Don't just change your look.</span><span lang="sl">Začuti svojo vrednost.</span><span lang="en">Feel your worth.</span></div>
+      </div>
+      <p class="sign"><span lang="sl">Bodi svoj metulj.</span><span lang="en">Be your own butterfly.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="sec" id="obisk">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow"><span lang="sl">Obisk in kontakt</span><span lang="en">Visit & contact</span></span>
+      <h2><span lang="sl">Se vidimo <em>na Bežigradu.</em></span><span lang="en">See you <em>in Bežigrad.</em></span></h2>
+    </div>
+    <div class="visit">
+      <div class="vcard">
+        <div class="vrow"><span class="ic"><svg class="ico"><use href="#i-pin"/></svg></span><div><b lang="sl">Kje smo</b><b lang="en">Where we are</b><p>Bežigrad 6, 1000 Ljubljana · <a class="link" href="https://maps.google.com/?q=Be%C5%BEigrad%206%2C%20Ljubljana" target="_blank" rel="noopener"><span lang="sl">Odpri zemljevid</span><span lang="en">Open map</span></a></p></div></div>
+        <div class="vrow"><span class="ic"><svg class="ico"><use href="#i-clock"/></svg></span><div><b lang="sl">Odpiralni čas</b><b lang="en">Opening hours</b><p lang="sl">Objavimo pred odprtjem.</p><p lang="en">Published before opening.</p></div></div>
+        <div class="vrow"><span class="ic"><svg class="ico"><use href="#i-phone"/></svg></span><div><b lang="sl">Telefon</b><b lang="en">Phone</b><p><a class="link" href="tel:+38669304944">069 304 944</a></p></div></div>
+        <div class="vrow"><span class="ic"><svg class="ico"><use href="#i-mail"/></svg></span><div><b lang="sl">E-pošta</b><b lang="en">Email</b><p lang="sl">Dodamo v končni različici.</p><p lang="en">Added in the final version.</p></div></div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px">
+          <button class="btn btn-olive" type="button" data-open-qo><svg class="ico"><use href="#i-cal"/></svg><span lang="sl">Rezerviraj termin</span><span lang="en">Book a visit</span></button>
+          <a class="btn btn-line" href="tel:+38669304944"><svg class="ico"><use href="#i-phone"/></svg><span lang="sl">Pokliči</span><span lang="en">Call</span></a>
+        </div>
+      </div>
+      <div class="plate"><img src="img/tabla.webp" alt="Ulanni – zlata tabla na fasadi" loading="lazy"><span class="cap"><span lang="sl">Vizualna ponazoritev</span><span lang="en">Visual concept</span></span></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <a class="brand" href="#top"><img class="bfly" src="img/butterfly.webp" alt="" width="44" height="37" loading="lazy"><span><b>Ulanni</b><small lang="sl">Lepo ostane. Novo zaživi.</small><small lang="en">Beauty stays. New comes alive.</small></span></a>
+        <p style="color:var(--muted);font-size:14.5px;margin-top:12px;max-width:34ch"><span lang="sl">Krožna trgovina, vintage, šiviljske storitve in stilska svetovanja.</span><span lang="en">Circular shop, vintage, tailoring and style consulting.</span></p>
+        <div class="soc"><a href="#" aria-label="Instagram"><svg class="ico"><use href="#i-insta"/></svg></a><a href="#" aria-label="Facebook"><svg class="ico"><use href="#i-fb"/></svg></a><a href="tel:+38669304944" aria-label="Telefon"><svg class="ico"><use href="#i-phone"/></svg></a></div>
+      </div>
+      <div><h5 lang="sl">Ponudba</h5><h5 lang="en">Offer</h5><ul><li><a href="#butik"><span lang="sl">Second hand</span><span lang="en">Second hand</span></a></li><li><a href="#sivalnica"><span lang="sl">Šivalnica</span><span lang="en">Alterations</span></a></li><li><a href="#stil"><span lang="sl">Stilsko svetovanje</span><span lang="en">Styling</span></a></li><li><a href="#ucilnica"><span lang="sl">Spletna učilnica</span><span lang="en">Academy</span></a></li></ul></div>
+      <div><h5 lang="sl">Info</h5><h5 lang="en">Info</h5><ul><li><a href="#cenik"><span lang="sl">Cenik</span><span lang="en">Prices</span></a></li><li><a href="#kartica"><span lang="sl">Kartica zaupanja</span><span lang="en">Loyalty card</span></a></li><li><a href="#filozofija"><span lang="sl">Filozofija</span><span lang="en">Philosophy</span></a></li><li><a href="#obisk"><span lang="sl">Kontakt</span><span lang="en">Contact</span></a></li></ul></div>
+      <div><h5 lang="sl">Obisk</h5><h5 lang="en">Visit</h5><ul><li style="color:var(--muted)">Bežigrad 6, Ljubljana</li><li><a href="tel:+38669304944">069 304 944</a></li><li><a href="#" data-open-qo><span lang="sl">Hitro naročilo →</span><span lang="en">Quick order →</span></a></li></ul></div>
+    </div>
+    <div class="legal"><span>© 2026 Ulanni · Hiša ponovne uporabe</span><span lang="sl">Predogled oblikovanja · ni spletne prodaje</span><span lang="en">Design preview · no online sales</span></div>
+  </div>
+</footer>
+
+<!-- MOBILE DOCK -->
+<nav class="dock" aria-label="Hitre akcije">
+  <a href="tel:+38669304944"><svg class="ico"><use href="#i-phone"/></svg><span lang="sl">Pokliči</span><span lang="en">Call</span></a>
+  <button type="button" class="main-a" data-open-qo><svg class="ico"><use href="#i-bag"/></svg><span lang="sl">Hitro naročilo</span><span lang="en">Quick order</span><span class="count" data-count></span></button>
+  <a href="#obisk"><svg class="ico"><use href="#i-pin"/></svg><span lang="sl">Kje smo</span><span lang="en">Find us</span></a>
+</nav>
+
+<!-- QUICK ORDER DRAWER -->
+<div class="scrim" data-close-qo></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="qoTitle">
+  <div class="dh">
+    <h3 id="qoTitle"><svg class="ico"><use href="#i-bag"/></svg><span lang="sl">Hitro naročilo</span><span lang="en">Quick order</span></h3>
+    <button class="x" type="button" data-close-qo aria-label="Zapri"><svg class="ico"><use href="#i-x"/></svg></button>
+  </div>
+  <form class="db" id="qoForm" novalidate>
+    <fieldset>
+      <legend><i>1</i><span lang="sl">Kaj želiš?</span><span lang="en">What would you like?</span></legend>
+      <div class="chips" id="svcChips"></div>
+      <div class="cart" id="cart"></div>
+    </fieldset>
+    <fieldset>
+      <legend><i>2</i><span lang="sl">Kdaj?</span><span lang="en">When?</span></legend>
+      <div class="f2">
+        <label class="fl"><span lang="sl">Želeni dan</span><span lang="en">Preferred day</span><input type="date" name="date" id="qoDate"></label>
+        <label class="fl"><span lang="sl">Del dneva</span><span lang="en">Time of day</span><select name="part"><option value="any" data-en="Any time">Vseeno</option><option value="am" data-en="Morning">Dopoldne</option><option value="pm" data-en="Afternoon">Popoldne</option></select></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend><i>3</i><span lang="sl">Kontakt</span><span lang="en">Contact</span></legend>
+      <div class="f2">
+        <label class="fl"><span lang="sl">Ime *</span><span lang="en">Name *</span><input name="name" autocomplete="name" required></label>
+        <label class="fl"><span lang="sl">Telefon *</span><span lang="en">Phone *</span><input name="phone" type="tel" autocomplete="tel" required></label>
+      </div>
+      <label class="fl"><span lang="sl">E-pošta (neobvezno)</span><span lang="en">Email (optional)</span><input name="email" type="email" autocomplete="email"></label>
+      <label class="fl"><span lang="sl">Opombe (neobvezno)</span><span lang="en">Notes (optional)</span><textarea name="note" data-ph-sl="npr. krajšanje za 3 cm, hlače iz džinsa" data-ph-en="e.g. shorten by 3 cm, denim trousers" placeholder="npr. krajšanje za 3 cm, hlače iz džinsa"></textarea></label>
+      <label class="upload"><svg class="ico"><use href="#i-camera"/></svg><span id="upTxt"><span lang="sl">Dodaj fotografijo oblačila (neobvezno)</span><span lang="en">Add a photo of the garment (optional)</span></span><input type="file" accept="image/*" multiple id="upload"></label>
+    </fieldset>
+  </form>
+  <div class="df">
+    <div class="sum" id="sum"></div>
+    <div class="err" id="err" role="alert"></div>
+    <div class="row">
+      <button class="btn btn-olive" type="submit" form="qoForm"><svg class="ico"><use href="#i-check"/></svg><span lang="sl">Pošlji naročilo</span><span lang="en">Send order</span></button>
+      <a class="btn btn-line icon-btn" id="smsBtn" href="#" aria-label="SMS"><svg class="ico"><use href="#i-msg"/></svg></a>
+      <a class="btn btn-line icon-btn" href="tel:+38669304944" aria-label="Pokliči"><svg class="ico"><use href="#i-phone"/></svg></a>
+    </div>
+    <p class="note"><span lang="sl">Predogled: obrazec še ni povezan. Termin ti potrdimo po telefonu. Gumb SMS odpre sporočilo s tvojim naročilom.</span><span lang="en">Preview: the form isn't connected yet. We confirm your time by phone. The SMS button opens a message with your order.</span></p>
+  </div>
+  <div class="done">
+    <span class="ic"><svg class="ico"><use href="#i-butterfly"/></svg></span>
+    <h3><span lang="sl">Hvala, prejeli smo!</span><span lang="en">Thank you, received!</span></h3>
+    <p class="lead" style="font-size:16px"><span lang="sl">Pokličemo te in potrdimo termin. Vsaka preobrazba se začne z majhnim korakom.</span><span lang="en">We'll call to confirm your time. Every transformation starts with a small step.</span></p>
+    <button class="btn btn-line" type="button" id="newOrder"><span lang="sl">Novo naročilo</span><span lang="en">New order</span></button>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+  var L = 'sl';
+  var store = { get:function(k){try{return localStorage.getItem(k)}catch(e){return null}}, set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}} };
+  var $ = function(s,r){return (r||document).querySelector(s)}, $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+  var tx = function(o){return o[L]||o.sl};
+
+  /* ---------- data ---------- */
+  var SERVICES = {
+    hem:{sl:'Krajšanje hlač / krila',en:'Hemming',icon:'scissors',price:'11,50 €'},
+    hemorig:{sl:'Krajšanje z originalnim robom',en:'Hem with original edge',icon:'scissors',price:'15,00 €'},
+    hemfine:{sl:'Elegantne hlače / krilo',en:'Tailored trousers / skirt',icon:'dress',price:'17,00 €'},
+    zip:{sl:'Menjava zadrge',en:'Zip replacement',icon:'zip',price:'14,00 €'},
+    repair:{sl:'Popravilo',en:'Repair',icon:'needle',price:'od 12,00 €'},
+    fit:{sl:'Prilagoditev po meri',en:'Custom fitting',icon:'ruler',price:'od 13,00 €'},
+    upcycle:{sl:'Upcycling',en:'Upcycling',icon:'recycle',price:'od 15 €'},
+    tryon:{sl:'Pomerjanje kosa',en:'Try-on visit',icon:'hanger',price:'0 €'},
+    style:{sl:'Stilski posvet',en:'Style session',icon:'palette',price:'od 180 €'},
+    makeover:{sl:'Celostna preobrazba',en:'Complete makeover',icon:'sparkle',price:'299 €'},
+    course:{sl:'Tečaj šivanja',en:'Sewing course',icon:'spool',price:'120 €'}
+  };
+  var CHIP_ORDER = ['hem','zip','repair','fit','upcycle','tryon','style','makeover','course'];
+  var ITEMS = [
+    {id:'b1',img:'img/item-roza-obleka.webp',cat:'dress',icon:'dress',kind:{sl:'SECOND HAND',en:'SECOND HAND'},name:{sl:'Roza obleka s čipko',en:'Pink lace dress'},meta:{sl:'Velikost M · vzorec',en:'Size M · sample'},price:'3,00 €'},
+    {id:'b2',img:'img/item-olivni-plasc.webp',cat:'coat',icon:'coat',kind:{sl:'SECOND HAND',en:'SECOND HAND'},name:{sl:'Olivni plašč',en:'Olive coat'},meta:{sl:'Velikost L · vzorec',en:'Size L · sample'},price:'3,00 €'},
+    {id:'b3',img:'img/item-obleka-pike.webp',cat:'dress',icon:'dress',kind:{sl:'UPCYCLING',en:'UPCYCLED'},name:{sl:'Obleka s pikami',en:'Polka-dot dress'},meta:{sl:'Velikost S · vzorec',en:'Size S · sample'},price:'15,00 €'},
+    {id:'b4',img:'img/item-klobuk.webp',cat:'acc',icon:'hat',kind:{sl:'POSEBNI KOS',en:'SPECIAL PIECE'},name:{sl:'Roza klobuk z vrtnico',en:'Pink hat with a rose'},meta:{sl:'Ena velikost · vzorec',en:'One size · sample'},price:'10,00 €'}
+  ];
+  var PRODUCTS = [
+    {id:'p1',img:'img/planer-2027.webp',name:{sl:'Celoletni planer 2027',en:'Year planner 2027'}},
+    {id:'p2',img:'img/mini-beleznica.webp',name:{sl:'Mini beležnica obveznosti',en:'Mini task notebook'}},
+    {id:'p3',img:'img/koledar-2027.webp',name:{sl:'Modni koledar 2027',en:'Fashion calendar 2027'}}
+  ];
+  var LOOKUP = {}; ITEMS.concat(PRODUCTS).forEach(function(x){LOOKUP[x.id]=x});
+
+  /* ---------- state ---------- */
+  var state = {svc:{}, cart:{}};
+  function count(){ return Object.keys(state.svc).length + Object.keys(state.cart).reduce(function(a,k){return a+state.cart[k]},0); }
+
+  /* ---------- render ---------- */
+  function ico(n){return '<svg class="ico"><use href="#i-'+n+'"/></svg>'}
+  function from(p){return L==='en'? p.replace('od ','from ').replace(/(\d+),(\d+) €/,'€$1.$2').replace(/(\d+) €/,'€$1') : p}
+
+  function renderItems(){
+    var f = ($('.filters [aria-pressed=true]')||{}).dataset; f = f? f.f : 'all';
+    $('#items').innerHTML = ITEMS.filter(function(i){return f==='all'||i.cat===f}).map(function(i){
+      var on = !!state.cart[i.id];
+      return '<article class="item"><div class="ph"><span class="kind">'+tx(i.kind)+'</span><span class="st">'+(L==='en'?'Available':'Na voljo')+'</span>'+(i.img?'<img src="'+i.img+'" alt="'+tx(i.name)+'" loading="lazy">':ico(i.icon))+'</div>'+
+        '<div class="body"><h4>'+tx(i.name)+'</h4><span class="meta">'+tx(i.meta)+'</span><div class="row"><span class="price">'+from('od '+i.price)+'</span>'+
+        '<button class="add'+(on?' on':'')+'" type="button" data-item="'+i.id+'">'+ico(on?'check':'hanger')+(on?(L==='en'?'Reserved':'Rezervirano'):(L==='en'?'Try it on':'Želim pomeriti'))+'</button></div></div></article>';
+    }).join('');
+  }
+  function renderProds(){
+    $('#prods').innerHTML = PRODUCTS.map(function(p){
+      var on = !!state.cart[p.id];
+      return '<div class="prod"><img src="'+p.img+'" alt="'+tx(p.name)+'" loading="lazy"><h4>'+tx(p.name)+'</h4><small>'+(L==='en'?'Pre-order · price soon':'Prednaročilo · cena kmalu')+'</small>'+
+        '<div class="row"><button class="add'+(on?' on':'')+'" type="button" data-item="'+p.id+'">'+ico(on?'check':'plus')+(on?(L==='en'?'Added':'Dodano'):(L==='en'?'Pre-order':'Prednaroči'))+'</button></div></div>';
+    }).join('');
+  }
+  function renderChips(){
+    $('#svcChips').innerHTML = CHIP_ORDER.map(function(k){
+      var s=SERVICES[k]; return '<button type="button" class="chip" data-chip="'+k+'" aria-pressed="'+(!!state.svc[k])+'">'+ico(s.icon)+tx(s)+'</button>';
+    }).join('') + Object.keys(state.svc).filter(function(k){return CHIP_ORDER.indexOf(k)<0}).map(function(k){
+      var s=SERVICES[k]; return '<button type="button" class="chip" data-chip="'+k+'" aria-pressed="true">'+ico(s.icon)+tx(s)+'</button>';
+    }).join('');
+  }
+  function renderCart(){
+    $('#cart').innerHTML = Object.keys(state.cart).map(function(id){
+      var x=LOOKUP[id], isP=id[0]==='p';
+      return '<div class="ci"><span>'+tx(x.name)+'<small>'+(isP?(L==='en'?'Pre-order':'Prednaročilo'):(L==='en'?'Try-on reservation':'Rezervacija pomerjanja'))+'</small></span>'+
+        (isP?'<span class="qty"><button type="button" data-q="-1" data-id="'+id+'" aria-label="-">'+ico('minus')+'</button><span>'+state.cart[id]+'</span><button type="button" data-q="1" data-id="'+id+'" aria-label="+">'+ico('plus')+'</button></span>':'<span></span>')+
+        '<button type="button" class="rm" data-rm="'+id+'" aria-label="Odstrani">'+ico('x')+'</button></div>';
+    }).join('');
+  }
+  function summaryText(){
+    var parts = Object.keys(state.svc).map(function(k){return tx(SERVICES[k])});
+    Object.keys(state.cart).forEach(function(id){ parts.push(tx(LOOKUP[id].name)+(id[0]==='p'&&state.cart[id]>1?' ×'+state.cart[id]:'')); });
+    return parts;
+  }
+  function renderAll(){
+    renderItems(); renderProds(); renderChips(); renderCart();
+    var n = count();
+    $$('[data-count]').forEach(function(e){e.textContent=n||''; e.dataset.n=n});
+    var p = summaryText();
+    $('#sum').textContent = p.length ? (L==='en'?'Selected: ':'Izbrano: ')+p.join(', ') : (L==='en'?'Nothing selected yet — choose a service above.':'Še nič izbrano — izberi storitev zgoraj.');
+    updateSms();
+  }
+  function updateSms(){
+    var f=$('#qoForm'), p=summaryText();
+    var body=(L==='en'?'Hello Ulanni, I would like: ':'Pozdravljeni, Ulanni! Želim: ')+(p.join(', ')||'-')+
+      (f.date.value?' | '+(L==='en'?'Day: ':'Dan: ')+f.date.value:'')+
+      (f.name.value?' | '+f.name.value:'')+(f.note.value?' | '+f.note.value:'');
+    $('#smsBtn').href='sms:+38669304944?&body='+encodeURIComponent(body);
+  }
+
+  /* ---------- lang ---------- */
+  function setLang(l){
+    L=l; document.documentElement.lang=l; store.set('ulanni-lang',l);
+    $$('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===l)});
+    $$('[data-ph-sl]').forEach(function(e){e.placeholder=e.dataset['ph'+(l==='en'?'En':'Sl')]});
+    $$('option[data-en]').forEach(function(o){ if(!o.dataset.sl) o.dataset.sl=o.textContent; o.textContent = l==='en'?o.dataset.en:o.dataset.sl; });
+    document.title = l==='en' ? 'Ulanni · House of Reuse' : 'Ulanni · Hiša ponovne uporabe';
+    renderAll(); renderQuiz();
+  }
+  $$('.lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang)})});
+
+  /* ---------- drawer ---------- */
+  var lastFocus=null;
+  function openQO(){ lastFocus=document.activeElement; document.body.classList.add('qo'); $('#drawer').classList.remove('sent'); setTimeout(function(){$('.x').focus()},50); }
+  function closeQO(){ document.body.classList.remove('qo'); if(lastFocus) lastFocus.focus(); }
+  function toast(msg){ var t=$('#toast'); t.innerHTML=ico('check')+msg; t.classList.add('show'); clearTimeout(t._t); t._t=setTimeout(function(){t.classList.remove('show')},1800); }
+
+  document.addEventListener('click',function(e){
+    var t=e.target.closest('[data-open-qo],[data-close-qo],[data-qs],[data-item],[data-chip],[data-q],[data-rm],.filters .chip');
+    if(!t) return;
+    if(t.hasAttribute('data-open-qo')){ e.preventDefault(); openQO(); }
+    else if(t.hasAttribute('data-close-qo')){ closeQO(); }
+    else if(t.dataset.qs){ state.svc[t.dataset.qs]=1; renderAll(); openQO(); }
+    else if(t.dataset.item){ var id=t.dataset.item; if(state.cart[id]) delete state.cart[id]; else { state.cart[id]=1; toast(L==='en'?'Added to your order':'Dodano v naročilo'); } renderAll(); }
+    else if(t.dataset.chip){ var k=t.dataset.chip; if(state.svc[k]) delete state.svc[k]; else state.svc[k]=1; renderAll(); }
+    else if(t.dataset.q){ var i=t.dataset.id; state.cart[i]=Math.max(1,Math.min(20,state.cart[i]+(+t.dataset.q))); renderAll(); }
+    else if(t.dataset.rm){ delete state.cart[t.dataset.rm]; renderAll(); }
+    else if(t.dataset.f){ $$('.filters .chip').forEach(function(c){c.setAttribute('aria-pressed',c===t)}); renderItems(); }
+  });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&document.body.classList.contains('qo')) closeQO(); });
+
+  var dateEl=$('#qoDate'); var d=new Date(); dateEl.min=d.toISOString().slice(0,10);
+  $('#qoForm').addEventListener('input',updateSms);
+  $('#upload').addEventListener('change',function(){ var n=this.files.length; $('#upTxt').innerHTML = n? (L==='en'? n+' photo(s) added':'Dodanih fotografij: '+n) : '<span lang="sl">Dodaj fotografijo oblačila (neobvezno)</span><span lang="en">Add a photo of the garment (optional)</span>'; });
+  $('#qoForm').addEventListener('submit',function(e){
+    e.preventDefault(); var f=this, err='';
+    if(!count()) err = L==='en'?'Please choose at least one service or item.':'Izberi vsaj eno storitev ali kos.';
+    else if(!f.name.value.trim()) err = L==='en'?'Please enter your name.':'Vpiši ime.';
+    else if(!/^[+\d][\d\s\/-]{5,}$/.test(f.phone.value.trim())) err = L==='en'?'Please enter a valid phone number.':'Vpiši veljavno telefonsko številko.';
+    $('#err').textContent=err; if(err) return;
+    $('#drawer').classList.add('sent');
+  });
+  $('#newOrder').addEventListener('click',function(){ state={svc:{},cart:{}}; $('#qoForm').reset(); $('#err').textContent=''; $('#drawer').classList.remove('sent'); renderAll(); });
+
+  $('#waitForm').addEventListener('submit',function(e){ e.preventDefault(); this.reset(); toast(L==='en'?'Thanks — you are on the list (preview).':'Hvala — prijava zabeležena (predogled).'); });
+
+  /* ---------- mobile nav ---------- */
+  var burger=$('.burger'), mnav=$('.mnav');
+  burger.addEventListener('click',function(){ var o=mnav.classList.toggle('open'); burger.setAttribute('aria-expanded',o); });
+  $$('.mnav a').forEach(function(a){a.addEventListener('click',function(){mnav.classList.remove('open');burger.setAttribute('aria-expanded',false)})});
+
+  /* ---------- colour quiz ---------- */
+  var Q=[
+    {q:{sl:'Kakšne barve so žile na zapestju?',en:'What colour are the veins on your wrist?'},a:[{sl:'Modrikaste',en:'Bluish',v:'c'},{sl:'Zelenkaste',en:'Greenish',v:'w'}]},
+    {q:{sl:'Kateri nakit ti bolj pristaja?',en:'Which jewellery suits you better?'},a:[{sl:'Srebro',en:'Silver',v:'c'},{sl:'Zlato',en:'Gold',v:'w'}]},
+    {q:{sl:'Kako se odzoveš na sonce?',en:'How does your skin react to sun?'},a:[{sl:'Hitro pordečim',en:'I burn easily',v:'c'},{sl:'Lepo porjavim',en:'I tan nicely',v:'w'}]},
+    {q:{sl:'Kontrast med lasmi in kožo?',en:'Contrast between your hair and skin?'},a:[{sl:'Nežen, svetel',en:'Soft, light',v:'l'},{sl:'Izrazit, globok',en:'Strong, deep',v:'d'}]}
+  ];
+  var RES={wl:{sl:'Pomlad',en:'Spring',d:{sl:'Tople, svetle in jasne barve: koralna, breskev, kremna.',en:'Warm, light, clear colours: coral, peach, cream.'},c:['#F4A48E','#F7C9A3','#F3E3C3','#9CC08B']},
+           cl:{sl:'Poletje',en:'Summer',d:{sl:'Hladne, nežne barve: pudrasto roza, sivkasta, morsko modra.',en:'Cool, soft colours: powder pink, lavender, sea blue.'},c:['#E7B7BF','#B9AED3','#9FB8CF','#C9CCD3']},
+           wd:{sl:'Jesen',en:'Autumn',d:{sl:'Tople, globoke barve: olivna, rja, gorčična, čokoladna.',en:'Warm, deep colours: olive, rust, mustard, chocolate.'},c:['#5E6930','#B5653A','#C9A13B','#6B4A33']},
+           cd:{sl:'Zima',en:'Winter',d:{sl:'Hladne, kontrastne barve: črna, bela, smaragdna, fuksija.',en:'Cool, high-contrast colours: black, white, emerald, fuchsia.'},c:['#1E1E24','#F5F5F5','#1F7A5C','#B3266A']}};
+  var qi=0, ans=[];
+  function renderQuiz(){
+    var el=$('#quiz'), h='';
+    if(qi<Q.length){
+      h='<span class="eyebrow">'+(L==='en'?'What type are you?':'Kakšen tip si?')+' · '+(qi+1)+'/4</span><div class="bar" style="margin-top:10px"><i style="width:'+(qi/4*100)+'%"></i></div><p class="q">'+tx(Q[qi].q)+'</p><div class="opts">'+
+        Q[qi].a.map(function(a){return '<button type="button" class="chip" data-qa="'+a.v+'">'+tx(a)+'</button>'}).join('')+'</div>';
+    } else {
+      var w=ans.slice(0,3).filter(function(x){return x==='w'}).length>=2?'w':'c', key=w+ans[3], r=RES[key];
+      h='<span class="eyebrow">'+(L==='en'?'Your colour type':'Tvoj barvni tip')+'</span><div class="res" style="margin-top:10px"><div><p class="q" style="margin:0 0 4px">'+tx(r)+'</p><p style="color:var(--muted);font-size:14.5px">'+tx(r.d)+'</p></div></div>'+
+        '<div class="sw" style="margin:12px 0">'+r.c.map(function(c){return '<i style="background:'+c+'"></i>'}).join('')+'</div>'+
+        '<div class="opts"><button type="button" class="chip" data-qs="style">'+ico('cal')+(L==='en'?'Confirm in a session':'Potrdi na posvetu')+'</button><button type="button" class="chip" data-qr>'+(L==='en'?'Again':'Ponovi')+'</button></div>'+
+        '<p class="note" style="margin-top:10px">'+(L==='en'?'A playful guide — the real analysis happens in daylight at the studio.':'Igriv namig — prava analiza poteka ob dnevni svetlobi v ateljeju.')+'</p>';
+    }
+    el.innerHTML=h;
+  }
+  $('#quiz').addEventListener('click',function(e){
+    var b=e.target.closest('[data-qa],[data-qr]'); if(!b) return;
+    if(b.hasAttribute('data-qr')){qi=0;ans=[]} else {ans.push(b.dataset.qa);qi++}
+    renderQuiz();
+  });
+
+  setLang(store.get('ulanni-lang')==='en'?'en':'sl');
+})();
+</script>
+</body>
+</html>
