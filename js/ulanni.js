@@ -1,0 +1,414 @@
+/* ULANNI – skupna skripta: jezik SL/EN, meni, hitro naročilo, obrazci */
+(function(){
+  /* stare povezave z enostranske različice (npr. ulanni.si/#cenik) vodijo na nove strani */
+  var MOVED={'cenik':'cenik.html','o-ulanni':'zgodba.html','filozofija':'zgodba.html','vrednote':'zgodba.html#vrednote','sporocilo':'zgodba.html#sporocilo',
+    'boutique':'storitve.html#boutique','atelje':'storitve.html#atelje','preobrazbe':'storitve.html#preobrazbe',
+    'ustvarjalnica':'ustvarjalnica.html','ucilnica':'ustvarjalnica.html#ucilnica','ljubljana-dor':'ljubljana-dor.html','foto-koticek':'ljubljana-dor.html#foto-koticek'};
+  var oldHash=location.hash.slice(1);
+  if(document.body.getAttribute('data-page')==='index'&&MOVED[oldHash]){location.replace(MOVED[oldHash].replace('#',location.search+'#')+(MOVED[oldHash].indexOf('#')<0?location.search:''));return}
+  var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+
+  /* ---------- jezik: slovenščina je zapisana v strani, angleščina pride iz tega slovarja ---------- */
+  var EN={
+    'Jezik':'Language','Hitro naročilo':'Quick order','Meni':'Menu','Glavni meni':'Main menu',
+    'Atelje':'Atelier','Preobrazbe':'Makeovers','Foto kotiček':'Photo corner','Ustvarjalnica':'Workshop','Spletna učilnica':'Online classroom','O ULANNI':'About ULANNI','Kontakt':'Contact',
+    'Metulj, znak preobrazbe':'Butterfly, the sign of transformation',
+    'Moda · Šiviljstvo · Preobrazbe':'Fashion · Tailoring · Makeovers',
+    'Lepo ostane.':'Beauty stays.','Zgodba se nadaljuje.':'The story goes on.',
+    'Več kot trgovina. Nov pogled na modo, lepoto in ponovno uporabo.':'More than a shop. A new way of seeing fashion, beauty and reuse.',
+    'Odkrij svet ULANNI':'Discover the world of ULANNI',
+    'Svetla trgovina z oblačili v nevtralnih tonih na obešalnikih':'A bright shop with clothes in neutral tones on hangers',
+    'Hitro naročanje':'Quick ordering','Kaj potrebuješ danes?':'What do you need today?',
+    'Izberi storitev, pusti ime in telefon – termin ti potrdimo s klicem.':'Choose a service, leave your name and phone – we will call to confirm your appointment.',
+    'Krajšanje hlač / krila':'Shortening trousers / skirt','Naroči':'Order','Menjava zadrge':'Zip replacement',
+    'Popravila in prešivanje':'Repairs and restitching','Pomerjanje kosa':'Trying on a piece','v trgovini':'in the shop',
+    'Stilsko svetovanje':'Style advice','Začetni tečaj šivanja':'Beginner sewing course',
+    'Raje pokličeš?':'Would you rather call?','Celoten obrazec za rezervacijo':'Full booking form',
+    'od 3,00 €':'from 3,00 €','od 10,00 €':'from 10,00 €','od 12,00 €':'from 12,00 €','od 13,00 €':'from 13,00 €','od 15,00 €':'from 15,00 €','od 25,00 €':'from 25,00 €','od 180,00 €':'from 180,00 €',
+    'Naša filozofija':'Our philosophy','Verjamemo, da lepota ne potrebuje vedno novega.':'We believe beauty does not always need something new.',
+    'Včasih potrebuje le drugačen pogled, malo ustvarjalnosti in novo priložnost.':'Sometimes all it needs is a different view, a little creativity and a new chance.',
+    'Oblačilom, predmetom in zgodbam dajemo novo življenje. Povezujemo modo, šiviljstvo, osebni slog, ustvarjalnost in trajnostno razmišljanje.':'We give clothes, objects and stories a new life. We bring together fashion, tailoring, personal style, creativity and sustainable thinking.',
+    'Pri ULANNI verjamemo, da lahko z majhnimi spremembami ustvarjamo velike premike. Ne gre samo za to, kaj nosimo, temveč tudi za to, kako živimo, ustvarjamo in kakšen svet puščamo za seboj.':'At ULANNI we believe small changes can make big shifts. It is not only about what we wear, but also how we live, create, and what kind of world we leave behind.',
+    'ULANNI — nit, ki povezuje lepoto, ljudi in odgovornost do planeta.':'ULANNI — the thread that connects beauty, people and care for the planet.',
+    'Pet vrednot ULANNI':'Five ULANNI values','Kaj nas vodi':'What guides us',
+    'Spoštovanje':'Respect','Do sebe, drugih ljudi, njihove zgodbe in dostojanstva.':'For ourselves, for other people, their stories and their dignity.',
+    'Trajnost':'Sustainability','Manj zavrženega. Več premišljenega. Več novih priložnosti.':'Less thrown away. More thought through. More new chances.',
+    'Ustvarjalnost':'Creativity','V vsakem kosu se skriva možnost za novo zgodbo.':'Every piece hides the chance of a new story.',
+    'Povezovanje':'Connection','Ljudje, ideje, izmenjava, sodelovanje in skupnost.':'People, ideas, exchange, collaboration and community.',
+    'Preobrazba':'Transformation','Nov pogled, osebni slog, samozavest in notranji sijaj.':'A new view, personal style, confidence and inner glow.',
+    'Svet ULANNI':'The world of ULANNI','Več kot moda':'More than fashion','Prostor za lepoto, ustvarjalnost in nove začetke.':'A place for beauty, creativity and new beginnings.',
+    'Čipkasta obleka na obešalniku':'A lace dress on a hanger','Oblačila z zgodbo.':'Clothes with a story.','Odkrij kolekcijo':'Discover the collection',
+    'Šivilja šiva za šivalnim strojem':'A seamstress sewing at a sewing machine','Lepota v novih podrobnostih.':'Beauty in new details.','Šiviljske storitve':'Tailoring services',
+    'Ženska v bež plašču ob zeleni steni':'A woman in a beige coat by a green wall','Odkrij svoj slog.':'Discover your style.','Bodi svoj metulj':'Be your own butterfly',
+    'Barvne špulice sukanca na mizi':'Coloured spools of thread on a table','Ustvari nekaj svojega.':'Make something of your own.','Tečaji in delavnice':'Courses and workshops',
+    'Pogled na Ljubljano z gradom nad mestom':'A view of Ljubljana with the castle above the city','Ljubljana v svoji najlepši zgodbi.':'Ljubljana in its most beautiful story.','Uredniška rubrika':'Editorial column',
+    'Moda, ki ima svojo zgodbo':'Fashion with its own story',
+    'Včasih je najlepši kos garderobe tisti, ki je že doživel svojo zgodbo. V ULANNI izbiramo oblačila in modne dodatke, ki si zaslužijo novo priložnost.':'Sometimes the most beautiful piece in a wardrobe is the one that already has a story. At ULANNI we choose clothes and accessories that deserve a new chance.',
+    'Vintage in retro oblačila':'Vintage and retro clothes','Skrbno izbrana second-hand oblačila':'Carefully chosen second-hand clothes',
+    'Plašči, jakne, hlače in obleke':'Coats, jackets, trousers and dresses','Torbice, čevlji in modni dodatki':'Handbags, shoes and accessories',
+    'Posebni sezonski izbori':'Special seasonal selections','Kosi, predelani v ateljeju ULANNI':'Pieces reworked in the ULANNI atelier',
+    'Filtriraj kolekcijo':'Filter the collection','Vse':'All','Obleke':'Dresses','Plašči':'Coats','Dodatki':'Accessories',
+    'Cvetlična obleka brez rokavov na obešalniku':'A sleeveless floral dress on a hanger','Obleka s čipko':'Lace dress','Velikost M · dobro ohranjena':'Size M · well kept',
+    'Želim pomeriti':'I want to try it on','Ženska v daljšem plašču':'A woman in a long coat','Olivni plašč':'Olive coat','Velikost L · volna':'Size L · wool',
+    'Ženska v obleki s pikami':'A woman in a polka-dot dress','Obleka s pikami':'Polka-dot dress','Velikost S · predelana v ateljeju':'Size S · reworked in the atelier',
+    'Klobuk s cvetjem in torbica na vintage razstavi':'A hat with flowers and a handbag at a vintage display','Posebni kos':'Special piece','Klobuk z vrtnico':'Hat with a rose','Ena velikost · vintage':'One size · vintage',
+    'Prikazani kosi so vzorčni primeri postavitve, ne dejanska zaloga. Vsak kos bo imel svojo fotografijo, velikost, stanje, ceno in podatek o razpoložljivosti. Za začetek deluje kot katalog s povpraševanjem; spletni nakup lahko dodamo pozneje.':'The pieces shown are layout samples, not actual stock. Each piece will have its own photo, size, condition, price and availability. At first it works as a catalogue with enquiries; online purchase can be added later.',
+    'Merilni trak in krojaške škarje na mizi':'A tape measure and tailoring scissors on a table',
+    'Šiviljski atelje':'Tailoring atelier','Ker si zaslužiš, da ti oblačilo lepo pristaja':'Because you deserve clothes that fit you beautifully',
+    'Vsako oblačilo lahko dobi novo življenje. V šiviljskem ateljeju ULANNI združujemo natančnost, spretnost in občutek za estetiko.':'Every garment can get a new life. In the ULANNI tailoring atelier we combine precision, skill and a feeling for aesthetics.',
+    'Storitve':'Services','Krajšanje in podaljševanje oblačil':'Shortening and lengthening clothes','Ožanje in prilagajanje postavi':'Taking in and fitting to your figure',
+    'Popravila zadrg in šivov':'Zip and seam repairs','Predelave in osvežitve oblačil':'Reworking and refreshing clothes','Ustvarjalno preoblikovanje starih kosov':'Creative reshaping of older pieces',
+    'Izbrana šiviljska dela po dogovoru':'Selected tailoring work by arrangement','Naroči šiviljsko storitev':'Order a tailoring service',
+    'Kako poteka':'How it works','Prinesi kos':'Bring the piece','Pokaži nam oblačilo in povej, kaj si želiš spremeniti.':'Show us the garment and tell us what you would like to change.',
+    'Skupaj izberemo rešitev':'We choose a solution together','Pomerimo, označimo in se dogovorimo za ceno in rok.':'We try it on, mark it, and agree on the price and the date.',
+    'Nosi ga znova':'Wear it again','Ob prevzemu pomeriš in tvoja zgodba se nadaljuje.':'You try it on at pick-up and your story goes on.',
+    'Stil in preobrazbe':'Style and makeovers','Celostna preobrazba, ki te spomni, kdo si.':'A complete makeover that reminds you who you are.',
+    'Pravi slog ni v tem, da sledimo vsem modnim pravilom. Pravi slog je, da odkrijemo, kaj poudari našo osebnost, lepoto in samozavest.':'True style is not about following every fashion rule. True style is discovering what brings out our personality, beauty and confidence.',
+    'Nova podoba sama ni dovolj. Naučiti se je treba, kako ti pristajajo barva, kroj in model ter kakšen tip si. Šele takrat svojo podobo res nosiš kot svojo.':'A new look alone is not enough. You need to learn which colours, cuts and styles suit you and what type you are. Only then do you truly wear your look as your own.',
+    'Ženska v bež plašču in klobuku ob zeleni steni':'A woman in a beige coat and hat by a green wall','Tvoje barve, tvoji kroji, tvoja podoba':'Your colours, your cuts, your look',
+    'Analiza barvnega tipa':'Colour type analysis','Svetovanje glede krojev in postave':'Advice on cuts and figure','Oblikovanje osebnega sloga':'Shaping your personal style',
+    'Urejanje garderobe in kapsulne kolekcije':'Wardrobe edit and capsule collections','Pomoč pri nakupovanju':'Shopping assistance',
+    'Make-up, pričeska in celostna preobrazba':'Make-up, hairstyle and complete makeover','Fotografiranje končne podobe':'A photo shoot of your new look',
+    'Svetovanje na daljavo, prek videoklica':'Remote advice by video call','Spoznaj svoj novi slog':'Meet your new style',
+    'Stena, prekrita s cvetjem':'A wall covered in flowers','Cvetlična stena pred trgovino':'The flower wall in front of the shop',
+    'Vsaka preobrazba si zasluži fotografijo. Pred trgovino in na steni ateljeja raste cvetlični kotiček — prostor, kjer se nova podoba fotografira in kjer se ULANNI pokaže mimoidočim.':'Every makeover deserves a photo. In front of the shop and on the atelier wall a flower corner is growing — a place to photograph a new look, and where ULANNI greets passers-by.',
+    'Vhod v trgovino z lončnicami in plezajočimi vrtnicami':'A shop entrance with potted plants and climbing roses','Vhod, ki te povabi noter':'An entrance that invites you in',
+    'Cvetovi v puder roza in kremnih odtenkih':'Flowers in powder pink and cream','Barve znamke, tudi v cvetju':'The brand colours, in flowers too',
+    'Suho cvetje pred peščenim ozadjem':'Dried flowers against a sand background','Suho cvetje za zimski izbor':'Dried flowers for the winter selection',
+    'Kotiček se menja s sezono. Spomladi vrtnice in potonike, poleti bela in puder roza, jeseni suho cvetje in trave.':'The corner changes with the seasons: roses and peonies in spring, white and powder pink in summer, dried flowers and grasses in autumn.',
+    'Fotografiraj se pri nas':'Have your photo taken here',
+    'Cvetlična stena je v pripravi. Fotografije prikazujejo želeno vzdušje, ne končnega kotička.':'The flower wall is in preparation. The photos show the intended mood, not the finished corner.',
+    'Ustvari. Preoblikuj. Zaživi.':'Create. Reshape. Come alive.',
+    'Znanje je najlepše darilo, ki ga lahko podarimo sami sebi. V ustvarjalnici ULANNI se učimo šivanja, predelovanja oblačil in ustvarjalne ponovne uporabe — v živo, v ateljeju.':'Knowledge is the most beautiful gift we can give ourselves. In the ULANNI workshop we learn sewing, reworking clothes and creative reuse — in person, in the atelier.',
+    'Starinski šivalni stroj':'An antique sewing machine','Osnove dela s šivalnim strojem, prvi šivi in prvi izdelek, ki ga odneseš domov.':'Sewing machine basics, your first seams and a first piece to take home.',
+    'Zložene tkanine s čipkastim robom':'Folded fabrics with a lace edge','Nadaljevalni tečaj':'Advanced course',
+    'Kroji, prilagoditve po meri in zahtevnejši šivi za tiste, ki že znajo osnove.':'Patterns, made-to-measure fitting and more demanding seams for those who know the basics.',
+    'Zloženi barvni kosi blaga na polici':'Folded coloured fabrics on a shelf','Predelava in prenova':'Reworking and renewal',
+    'Ustvarjalne delavnice, kjer iz pozabljenega kosa nastane nekaj novega.':'Creative workshops where a forgotten piece becomes something new.',
+    'Prijavi se na tečaj':'Sign up for a course',
+    'Nauči se nositi svojo podobo':'Learn to wear your look',
+    'Celostna preobrazba videza sama po sebi ni dovolj. Treba se je naučiti, kako ti pristaja barva, kakšen kroj in model te poudari in kakšen tip si.':'A complete makeover is not enough on its own. You need to learn which colours suit you, which cuts and styles flatter you, and what type you are.',
+    'Zato ULANNI pripravlja spletno učilnico: šivanje, barve, kroji in slog — doma, v svojem ritmu, s koraki iz ateljeja.':'That is why ULANNI is preparing an online classroom: sewing, colours, cuts and style — at home, at your own pace, with steps from the atelier.',
+    'Ženska šiva za mizo':'A woman sewing at a table','Tečaji šivanja':'Sewing courses',
+    'Šivalni stroj in osnovni šivi, krajšanje, menjava zadrge, kroji in upcycling.':'The sewing machine and basic seams, shortening, zip replacement, patterns and upcycling.',
+    'V pripravi':'Coming soon','Tri majice v različnih barvah, ena ob drugi':'Three tops in different colours side by side','Spoznaj svoj slog':'Get to know your style',
+    'Barve, ki te poživijo, postava in linije, kroji in modeli, kakšen tip si.':'Colours that brighten you, figure and lines, cuts and styles, what type you are.',
+    'Roki z bucikami ob kosu blaga':'Hands with pins on a piece of fabric','Izobraževanje za stilista':'Stylist training',
+    'Barvna analiza in proporci, pogovor s stranko, garderoba in nakupovanje iz druge roke.':'Colour analysis and proportions, talking with a client, wardrobe and second-hand shopping.',
+    'Svetovanje na daljavo':'Remote advice',
+    'Osebni posvet prek videoklica: pregled garderobe, tvoje barve, načrt naslednjih korakov.':'A personal consultation by video call: wardrobe review, your colours, a plan for the next steps.',
+    'Spletna učilnica se odpira v naslednji fazi. Cene in datumi še niso določeni; obiskovalci se bodo lahko prijavili na obvestilo.':'The online classroom opens in the next phase. Prices and dates are not set yet; visitors will be able to sign up for a notice.',
+    'Kotiček ateljeja s starinsko mizo in krojaško lutko':'A corner of the atelier with an antique table and a dress form','Atelje ULANNI':'The ULANNI atelier',
+    'Zgodba ULANNI se začne pri ustvarjanju':'The ULANNI story begins with making',
+    'ULANNI je nastal iz ljubezni do mode, ustvarjanja in prepričanja, da ima lepota več kot eno življenje.':'ULANNI was born from a love of fashion and making, and the belief that beauty has more than one life.',
+    'Za znamko stoji ustvarjalka, ki združuje znanje oblikovanja oblačil, šiviljske spretnosti, izkušnje z modo in občutek za osebno preobrazbo.':'Behind the brand is a maker who combines clothing design, tailoring skills, fashion experience and a feeling for personal transformation.',
+    'ULANNI je prostor, kjer se srečujejo preteklost, sedanjost in prihodnost. Kjer oblačila dobijo novo priložnost in ljudje nov pogled nase.':'ULANNI is a place where past, present and future meet. Where clothes get a new chance and people a new view of themselves.',
+    'Ne gre le za oblačila. Gre za odnos do sebe, do ustvarjanja in do sveta, v katerem živimo.':'It is not only about clothes. It is about how we treat ourselves, making, and the world we live in.',
+    'ULANNI — lepo ostane. Zgodba se nadaljuje.':'ULANNI — beauty stays. The story goes on.',
+    'Naše sporočilo':'Our message','Izberi zgodbo':'Choose a story',
+    'Ne zavrzi.':'Don’t throw it away.','Odkrij novo možnost.':'Discover a new possibility.','Ne išči popolnosti.':'Don’t chase perfection.',
+    'Ne kupuj samo stvari.':'Don’t just buy things.','Izberi zgodbo.':'Choose a story.','Ne spreminjaj samo videza.':'Don’t only change your look.','Začuti svojo vrednost.':'Feel your worth.',
+    'Naše poslanstvo':'Our mission','Ustvarjati prostor, kjer se srečujejo krožna moda, šiviljstvo, osebna preobrazba in ljudje.':'To create a place where circular fashion, tailoring, personal transformation and people meet.',
+    'Kjer stvari dobijo novo življenje, ljudje nov navdih in ideje priložnost, da postanejo resničnost.':'Where things get a new life, people new inspiration, and ideas the chance to become real.',
+    'Skupaj za lepši, odgovornejši in bolj ustvarjalen svet.':'Together for a more beautiful, responsible and creative world.',
+    'Vsaka nit šteje. Vsaka izbira pušča sled.':'Every thread counts. Every choice leaves a trace.',
+    'Most čez Ljubljanico v starem mestnem jedru':'A bridge over the Ljubljanica in the old town',"Pečat Ljubljana D'OR":"Ljubljana D'OR seal",
+    'Zlata nit lepote, mode in zgodb.':'A golden thread of beauty, fashion and stories.',
+    'Tlakovana ulica med meščanskimi hišami':'A cobbled street between old town houses','Mesto':'City',
+    'Ljubljanske zgodbe in posebni kotički':'Ljubljana stories and special corners','Kraji, mimo katerih hodimo vsak dan, in zgodbe, ki jih redko slišimo.':'Places we pass every day, and stories we rarely hear.',
+    'Starinski predmeti in oblačila v trgovini':'Antique objects and clothes in a shop','Moda':'Fashion','Moda nekoč in danes':'Fashion then and now',
+    'Kaj so nosile Ljubljančanke pred sto leti in kaj od tega še vedno deluje.':'What the women of Ljubljana wore a hundred years ago, and what of it still works.',
+    'Police z zloženimi tkaninami v rokodelski delavnici':'Shelves of folded fabrics in a craft workshop','Ljudje':'People','Ustvarjalci in rokodelci':'Makers and craftspeople',
+    'Obrti, ki ostajajo, in ženske z navdihujočimi zgodbami.':'Crafts that remain, and women with inspiring stories.',
+    'V rubriki bodo tudi vintage kultura in estetika, dogodki, fotografije in ustvarjalni projekti ULANNI. Ljubljana D’OR je podpis znamke — ljubljanska identiteta, ki ULANNI doda zgodbo.':'The column will also cover vintage culture and aesthetics, events, photography and ULANNI creative projects. Ljubljana D’OR is the brand’s signature — a Ljubljana identity that gives ULANNI its story.',
+    'Cenik':'Prices','Jasne cene':'Clear prices',
+    'Krajšanje hlač ali krila':'Shortening trousers or a skirt','Krajšanje z originalnim robom':'Shortening with the original hem','Elegantne hlače ali krilo':'Tailored trousers or skirt',
+    'Popravila in prilagoditve':'Repairs and adjustments','Prešivanje':'Restitching','Stilsko svetovanje (1 h)':'Style advice (1 h)','Stilska preobrazba':'Style makeover',
+    'Celostna preobrazba':'Complete makeover','frizura, stil, fotografije':'hair, style, photos','Boutique in tečaji':'Boutique and courses',
+    'Oblačila z zgodbo':'Clothes with a story','Posebni kosi':'Special pieces','Upcycling, nova podoba':'Upcycling, a new look','Kreativne delavnice':'Creative workshops',
+    'Cene so prenesene iz obstoječega predloga in jih je treba pred objavo potrditi. Cene spletne učilnice še niso določene.':'Prices are taken from the existing draft and must be confirmed before launch. Online classroom prices are not set yet.',
+    'Obišči nas. Spoznaj svet ULANNI.':'Visit us. Get to know the world of ULANNI.',
+    'Izložba male trgovine na tlakovani ulici':'The window of a small shop on a cobbled street',
+    'Naslov':'Address','Odpri zemljevid':'Open map','Telefon':'Phone','E-pošta':'Email','Dodamo v končni različici.':'Added in the final version.',
+    'Odpiralni čas':'Opening hours','Objavimo pred odprtjem.':'Published before opening.','Instagram in Facebook':'Instagram and Facebook','Povezavi dodamo, ko profila potrdiva.':'Links added once both profiles are confirmed.',
+    'E-poštni naslov in odpiralni čas dodamo v kratkem.':'Email address and opening hours coming soon.',
+    'Rezerviraj termin':'Book an appointment','Izberi storitev in želeni dan. Termin ti potrdimo po telefonu ali e-pošti.':'Choose a service and a preferred day. We will confirm by phone or email.',
+    'Ime':'Name','Storitev':'Service',
+    'Šiviljski atelje – popravilo ali prilagoditev':'Tailoring atelier – repair or adjustment','Boutique – pomerjanje kosa':'Boutique – trying on a piece',
+    'Ustvarjalnica – tečaj v živo':'Workshop – in-person course','Fotografiranje v cvetličnem kotičku':'Photo shoot in the flower corner','Spletna učilnica – obvesti me':'Online classroom – notify me','Drugo':'Other',
+    'Želeni dan':'Preferred day','Del dneva':'Time of day','Dopoldne':'Morning','Popoldne':'Afternoon','Vseeno':'Any time',
+    'Sporočilo (neobvezno)':'Message (optional)','Npr. dvoje hlač za krajšanje':'E.g. two pairs of trousers to shorten','Pošlji rezervacijo':'Send booking',
+    'Hvala. V tem oblikovnem prototipu se rezervacija še ne pošilja — obrazec povežemo z e-pošto ULANNI pred objavo.':'Thank you. In this design prototype the booking is not sent yet — the form will be connected to ULANNI email before launch.',
+    'Lepo ostane. Zgodba se nadaljuje.':'Beauty stays. The story goes on.',
+    'Oblikovni prototip spletne strani. Del fotografij je še začasnih (Unsplash, prosta licenca) in jih postopno nadomeščamo s fotografijami ULANNI. Kontaktni podatki se pred objavo potrdijo.':'Website design prototype. Some photos are still temporary (Unsplash, free licence) and are being replaced with ULANNI photos. Contact details are confirmed before launch.',
+    'Zapri':'Close','Izberi storitev in pusti telefon. Poklicali te bomo in potrdili termin.':'Choose a service and leave your phone number. We will call you to confirm the appointment.',
+    'Pošlji naročilo':'Send order','Pošlji SMS':'Send SMS',
+    'Predogled: naročilo je izpolnjeno pravilno, vendar se podatki še nikamor ne pošljejo.':'Preview: the order is filled in correctly, but the details are not sent anywhere yet.',
+    'Novo zaživi.':'Something new comes alive.','ULANNI — lepo ostane. Novo zaživi.':'ULANNI — beauty stays. Something new comes alive.','Lepo ostane. Novo zaživi.':'Beauty stays. Something new comes alive.',
+    'od 8 €':'from 8 €','od 11 €':'from 11 €','od 25 €':'from 25 €','po ceniku':'see price list',
+    'Velikost M · svečana':'Size M · evening wear','Modni dodatek':'Accessory','Roza pletena torbica':'Pink knitted handbag','Biserni ročaj · ročno delo':'Pearl handle · handmade',
+    'Ženska v čipkasti obleki na zasneženi gozdni poti':'A woman in a lace dress on a snowy forest path',
+    'Ženska v temnem plašču in čipkasti obleki v zasneženem gozdu':'A woman in a dark coat and lace dress in a snowy forest',
+    'Čipkasta obleka v jesenskih barvah':'A lace dress in autumn colours',
+    'Ženska v olivnem plašču in olivnih hlačah z bordo torbico':'A woman in an olive coat and olive trousers with a burgundy handbag',
+    'Ženska v temni obleki s pikami in svetlem plašču':'A woman in a dark polka-dot dress and a light coat',
+    'Ženska v kremnem kostimu z roza pleteno torbico z bisernim ročajem':'A woman in a cream suit with a pink knitted handbag with a pearl handle',
+    'Ženska v čipkasti obleki s šopkom v jesenskem gozdu':'A woman in a lace dress with a bouquet in an autumn forest',
+    'Kolaž stajlingov ULANNI v olivni, bordo in kremni barvi':'A collage of ULANNI outfits in olive, burgundy and cream',
+    'Skica jesenske čipkaste obleke s pogledom spredaj in zadaj ter krojnimi deli':'A sketch of an autumn lace dress with front and back views and pattern pieces',
+    'Od skice do kroja: jesenska čipkasta obleka':'From sketch to pattern: an autumn lace dress',
+    'Ženska v kremnem kostimu z roza torbico ob Ljubljanici':'A woman in a cream suit with a pink handbag by the Ljubljanica',
+    'Ženska v kariranem kostimu na Tromostovju, zadaj Ljubljanski grad':'A woman in a tartan suit on the Triple Bridge, Ljubljana Castle behind',
+    'Ljubljana, Tromostovje':'Ljubljana, Triple Bridge',
+    'Kakovostna oblačila, šiviljska popravila in stilsko svetovanje na enem mestu.':'Quality clothes, tailoring repairs and style advice in one place.',
+    'Oblačila in dodatki':'Clothes and accessories','Rokavice':'Gloves','Šal / marama':'Scarf / headscarf','Majica':'T-shirt / top','Pajkice':'Leggings',
+    'Srajca / bluza':'Shirt / blouse','Pulover / jopica':'Jumper / cardigan','Hlače / krilo':'Trousers / skirt','Torba':'Bag',
+    'Obleke (dnevne in svečane)':'Dresses (day and evening)','Jakna':'Jacket','Bunda':'Winter jacket','Plašč':'Coat',
+    'Ekstra / firmato izdelki':'Extra / designer pieces',
+    'Izbrani kosi priznanih blagovnih znamk so 50–100 % dražji od osnovnih cen. Točna cena je vedno jasno navedena na posameznem artiklu.':'Selected pieces from renowned brands are 50–100 % above the base prices. The exact price is always clearly shown on each item.',
+    'Šiviljska popravila in predelave':'Tailoring repairs and alterations','Krajšanje':'Shortening',
+    'Hlače (strojno robljenje)':'Trousers (machine hem)','Hlače jeans (ohranitev originalnega roba)':'Jeans (keeping the original hem)',
+    'Hlače (ročno robljenje ali s trakom)':'Trousers (hand hem or with tape)','Krilo ali obleka (glede na širino in podlogo)':'Skirt or dress (depending on width and lining)',
+    'Rokavi (srajca, majica, pulover)':'Sleeves (shirt, top, jumper)','Rokavi (jakna, suknjič, plašč)':'Sleeves (jacket, blazer, coat)','Plašč ali suknjič (z razporkom)':'Coat or blazer (with vent)',
+    'Ožanje in širjenje':'Taking in and letting out','Hlače ali krilo (v stranskih ali zadnjem šivu)':'Trousers or skirt (side or back seam)',
+    'Obleka ali srajca':'Dress or shirt','Jakna ali suknjič':'Jacket or blazer',
+    'Menjava zadrg (brez cene zadrge)':'Zip replacement (zip not included)','Hlače ali krilo':'Trousers or skirt','Jakna ali vetrovka':'Jacket or windbreaker',
+    'Bunda ali plašč':'Winter jacket or coat','Puhovka':'Down jacket',
+    'Ostala popravila in predelave':'Other repairs and alterations','Šivanje gumba ali spenca':'Sewing on a button or a dart','2 € / kos':'2 € / piece',
+    'Menjava žepov (hlače, plašč)':'Replacing pockets (trousers, coat)','Menjava podloge (krilo, suknjič, plašč)':'Replacing lining (skirt, blazer, coat)',
+    'Zahtevnejše predelave, osvežitev kroja in šivanje':'More complex alterations, refreshing the cut and sewing','25 € / uro':'25 € / hour',
+    'Cene veljajo za delo brez materiala (zadrge, blago in sukanci se obračunajo posebej).':'Prices are for labour only (zips, fabric and thread are charged separately).',
+    'Pri zahtevnejših materialih (usnje, svila, večplastne podloge) se cena poviša za 20–30 %.':'For demanding materials (leather, silk, multi-layer linings) the price rises by 20–30 %.',
+    'Za nujna popravila (izdelava v 24 urah) se zaračuna 30–50 % dodatek.':'Urgent repairs (done within 24 hours) carry a 30–50 % surcharge.',
+    'Tečaji in delavnice':'Courses and workshops','Cene tečajev še niso dokončne.':'Course prices are not final yet.',
+    'Stilsko svetovanje in preobrazbe':'Style advice and makeovers','Kratka in spletna stilska svetovanja':'Short and online style advice',
+    'Kratko spletno stilsko svetovanje (30 min)':'Short online style consultation (30 min)',
+    'Video posvet na daljavo: hitri nasveti za kombiniranje oblačil, izbiro krojev glede na postavo ali pomoč pri stajlingu za poseben dogodek.':'A remote video consultation: quick tips on combining clothes, choosing cuts for your figure, or styling for a special occasion.',
+    'Spletna analiza garderobe in barv (60 min)':'Online wardrobe and colour analysis (60 min)',
+    'Pregled tvojih kosov na daljavo, predlogi novih kombinacij iz obstoječih oblačil in seznam manjkajočih ključnih kosov.':'A remote review of your pieces, new combinations from clothes you already own, and a list of missing key pieces.',
+    'Osebno stilsko svetovanje v trgovini Ulanni (45 min)':'Personal style advice in the Ulanni shop (45 min)',
+    'Svetovanje ob pomerjanju izbranih kosov v trgovini, določanje barvnega tipa in krojev. Ob nakupu oblačil nad 50 € je svetovanje brezplačno.':'Advice while trying on selected pieces in the shop, finding your colour type and cuts. Free with a clothing purchase over 50 €.',
+    'Stilske preobrazbe':'Style makeovers','Delna stilska preobrazba (do 2,5 ure)':'Partial style makeover (up to 2.5 hours)',
+    'Osebni stilski posvet, analiza postave in barv, sestava 2–3 celovitih kombinacij iz ponudbe Ulanni ter svetovanje pri prilagoditvi krojev po meri.':'A personal style consultation, figure and colour analysis, 2–3 complete outfits from the Ulanni range, and advice on made-to-measure fitting.',
+    'VIP paket':'VIP package','Celostna stilska preobrazba':'Complete style makeover',
+    'Popolna osvežitev videza in samozavesti v enem dnevu. Paket vključuje:':'A complete refresh of your look and confidence in one day. The package includes:',
+    'Poglobljen stilski posvet: analiza postave, barvna paleta in osebni slog':'An in-depth style consultation: figure analysis, colour palette and personal style',
+    'Sestava 3–4 celovitih stajlingov iz ponudbe Ulanni z modnimi dodatki':'3–4 complete outfits from the Ulanni range, with accessories',
+    'Urejanje pričeske (frizer) in poudarek naravne lepote':'Hairstyling (hairdresser) and enhancing your natural beauty',
+    'Profesionalno fotografiranje v novih kombinacijah':'A professional photo shoot in your new outfits',
+    '15 % popusta na izbrana oblačila in brezplačna osnovna šiviljska prilagoditev kupljenih kosov':'15 % off selected clothes and free basic fitting of the pieces you buy',
+    'Izbrana oblačila niso vključena v ceno, razen če se dogovorimo drugače.':'Selected clothes are not included in the price unless agreed otherwise.',
+    'Vse storitve lahko podariš tudi z darilnim bonom Ulanni. Termini potekajo po predhodnem dogovoru.':'Every service can also be given as an Ulanni gift voucher. Appointments by arrangement.',
+    'ULANNI se vrača':'ULANNI is back','V novi različici, z novim pogledom na svet':'In a new form, with a new view of the world',
+    'ULANNI se ponovno vrača – tokrat v novi različici, z novim pogledom na svet in na vrednote, ki nas vodijo.':'ULANNI is returning – this time in a new form, with a new view of the world and of the values that guide us.',
+    'Zavedamo se, da je za planet treba skrbeti: z lepimi mislimi, s premišljenim delom in s skrbjo za vse, kar že imamo. Zato oblačilom vračamo življenje, ljudem nov pogled nase, našemu prostoru pa toplino, v kateri lepo ostane in novo zaživi.':'We know the planet needs care: beautiful thoughts, thoughtful work and care for everything we already have. So we give clothes their life back, people a new view of themselves, and our space a warmth in which beauty stays and something new comes alive.',
+    'Dobrodošli nazaj v svetu ULANNI.':'Welcome back to the world of ULANNI.',
+    'Hiša modnih zgodb':'House of fashion stories',
+    'Plakat ULANNI – Hiša modnih zgodb: ustvarjalka v kariranem kostimu ob šivalnem stroju, s storitvami trgovine':'ULANNI poster – House of fashion stories: the maker in a tartan suit by a sewing machine, with the shop’s services',
+    'Trgovina z oblačili z druge roke':'A shop for second-hand clothes','Šiviljstvo in popravila oblačil':'Tailoring and clothing repairs',
+    'Upcikliranje in preobrazbe':'Upcycling and makeovers','Stilska svetovanja':'Style advice','Tečaji šivanja in stila':'Sewing and style courses',
+    'Vse skupaj – ljudje, stvari in planet.':'All together – people, things and the planet.',
+    'Instagram: ulanniboutique':'Instagram: ulanniboutique',
+    /* Moja zgodba */
+    'Ženska, ki nikoli ni nehala verjeti v novo pomlad.':'A woman who never stopped believing in a new spring.',
+    'Sem mama. Sem babi. Sem ženska, ki kljub vsemu nikoli ni nehala sanjati.':'I am a mother. I am a grandmother. I am a woman who, despite everything, never stopped dreaming.',
+    'Ženska, ki je skozi življenje spoznala, da lahko v svojih rokah drži platno in škarje – ne samo zato, da ustvarja oblačila, temveč tudi zato, da oblikuje svojo pot.':'A woman who learned through life that she can hold fabric and scissors in her hands – not only to make clothes, but also to shape her own path.',
+    'Moje življenje ni bilo vedno lahko. Bili so trenutki, ko sem iskala odgovore, ko sem se borila za pravice zase in za svoje otroke, ko sem kot mama samohranilka v najemnem stanovanju iskala načine, kako ustvariti varnejše, lepše in dostojnejše življenje. Bili so dnevi obupa, solze, kriki nemoči, padci in razočaranja. Tudi okolje ni vedno verjelo vame in ni vedno ponujalo priložnosti, ki sem jih potrebovala.':'My life has not always been easy. There were moments when I was searching for answers, when I fought for my rights and for my children, when as a single mother in a rented flat I looked for ways to build a safer, more beautiful and more dignified life. There were days of despair, tears, cries of helplessness, falls and disappointments. The people around me did not always believe in me either, and did not always offer the chances I needed.',
+    'Toda jaz nisem nehala iskati.':'But I did not stop searching.',
+    'Iskala sem rešitve, nove poti, majhne odprtine tam, kjer so se zdela vsa vrata zaprta. Včasih sem se morala ustaviti, zbrati moč in začeti znova. Takrat še nisem razumela, da me vse to oblikuje. Danes vem, da je bila prav tista notranja želja po boljšem življenju moja največja moč.':'I looked for solutions, new paths, small openings where every door seemed closed. Sometimes I had to stop, gather my strength and begin again. Back then I did not yet understand that all of this was shaping me. Today I know that this inner longing for a better life was my greatest strength.',
+    'Nekoč sem mislila, da me življenje preizkuša. Danes vem, da me je tudi oblikovalo.':'I once thought life was testing me. Today I know it was also shaping me.',
+    'Verjamem, da nihče ne more namesto nas narediti koraka, ki nas vodi naprej. Lahko dobimo pomoč, podporo in spodbudo, toda odločitev, da znova vstaneš, mora priti iz tebe.':'I believe no one can take the step that leads us forward for us. We can receive help, support and encouragement, but the decision to rise again has to come from within you.',
+    'Vsak od nas nosi v sebi svojega metulja. Včasih moramo skozi dolga obdobja tišine, dvomov in sprememb, preden razpnemo krila. In prav tako kot metulj tudi človek potrebuje čas, da postane to, kar v resnici lahko je.':'Each of us carries a butterfly within. Sometimes we must pass through long seasons of silence, doubt and change before we spread our wings. And just like a butterfly, a person needs time to become who they truly can be.',
+    'Zato danes drugače gledam na življenje. Na ljudi, na stvari, na naravo in na vse, kar nas obdaja. Verjamem, da svet ni nekaj, kar nam je dano samo v uporabo. Je nekaj, za kar smo odgovorni. Z mislimi, odločitvami in dejanji lahko prispevamo k lepšemu svetu – zase, za svoje otroke, vnuke in generacije, ki prihajajo za nami.':'That is why I see life differently today. People, things, nature and everything around us. I believe the world is not something given to us only to use. It is something we are responsible for. With our thoughts, choices and actions we can help make a more beautiful world – for ourselves, for our children, our grandchildren and the generations that come after us.',
+    'In tako se ponovno rojeva ULANNI.':'And so ULANNI is born again.',
+    'Po letih iskanja, ustvarjanja, preizkušenj in tudi obdobij, ko sem morala odložiti svoje sanje, se vračam. Ne kot PegySue, ki je nekoč ustvarjala v Izoli. Ne kot stara ULANNI.':'After years of searching, creating, trials, and times when I had to set my dreams aside, I am coming back. Not as PegySue, who once created in Izola. Not as the old ULANNI.',
+    'Vračam se kot nova, zrelejša in močnejša različica sebe. Z izkušnjami, ki jih nekoč nisem razumela, danes pa jih sprejemam kot del svoje zgodbe.':'I am returning as a new, more mature and stronger version of myself. With experiences I once did not understand, and which today I accept as part of my story.',
+    'ULANNI zame ni zgolj trgovina z oblačili. Je prostor, kjer stvari dobijo novo priložnost, ljudje nov pogled nase in ustvarjalnost novo življenje.':'For me, ULANNI is not just a clothes shop. It is a place where things get a new chance, people a new view of themselves, and creativity a new life.',
+    'Tukaj se srečujejo moda, šiviljstvo, popravila, upcikliranje, stilsko svetovanje in oblačila z drugo zgodbo. Tukaj ne iščemo popolnosti, temveč lepoto v drugačnosti, vrednost v ohranjenem in možnosti v tistem, kar bi drugi morda že odpisali.':'Here fashion, tailoring, repairs, upcycling, style advice and clothes with another story come together. Here we do not look for perfection, but for beauty in difference, value in what has been kept, and possibility in what others might have written off.',
+    'Ker verjamem, da ni treba vedno kupiti novega, da bi se počutili novi. Včasih je dovolj drugačen pogled, drobna sprememba, nekaj ustvarjalnosti in pogum, da si dovolimo zasijati.':'Because I believe we do not always need to buy something new to feel new. Sometimes a different view is enough, a small change, a little creativity and the courage to let ourselves shine.',
+    'Želim si, da bi ULANNI postal prostor srčnosti, dostojanstva, lepote in novih priložnosti. Prostor, kjer bomo z majhnimi dejanji prispevali k velikim spremembam.':'I wish for ULANNI to become a place of warmth, dignity, beauty and new opportunities. A place where small acts add up to big changes.',
+    'In če me življenje česa naučilo, me je naučilo predvsem tega:':'And if life has taught me anything, it has taught me this above all:',
+    'Nikoli ni prepozno, da začneš znova. Nikoli nisi prestar, preveč ranjen ali preveč oddaljen od svojih sanj, da ne bi mogel znova razpreti kril.':'It is never too late to begin again. You are never too old, too hurt or too far from your dreams to spread your wings once more.',
+    'Jaz sem jih.':'I have spread mine.',
+    'In danes vas vabim, da skupaj ustvarjamo lepši svet.':'And today I invite you to create a more beautiful world together.',
+    'ULANNI – Lepo ostane. Novo zaživi.':'ULANNI – Beauty stays. Something new comes alive.',
+    'Moja zgodba':'My story',
+    'Ženska v kariranem suknjiču in rjavih hlačah v ateljeju ULANNI, ob tabli z napisom Moda z dušo, za lepši jutri':'A woman in a tartan jacket and brown trousers in the ULANNI atelier, by a chalkboard reading “Fashion with soul, for a better tomorrow”',
+    'Moda z dušo, za lepši jutri':'Fashion with soul, for a better tomorrow',
+    /* objava */
+    'ULANNI – Hiša modnih zgodb | Ljubljana':'ULANNI – House of fashion stories | Ljubljana',
+    'Izberi storitev in nam pošlji SMS – termin ti potrdimo s klicem ali sporočilom.':'Choose a service and send us a text – we will confirm your appointment by call or message.',
+    'Izberi storitev in dan. Pripravimo ti SMS z vsemi podatki – samo še pošlješ ga in termin ti potrdimo.':'Choose a service and a day. We prepare a text message with all the details – you just send it and we confirm the appointment.',
+    'Fotografijo oblačila lahko pripneš k SMS-u.':'You can attach a photo of the garment to the text message.',
+    'Pokliči':'Call',
+    'Odpira se aplikacija za sporočila z že pripravljenim besedilom – samo še pošlji. Če se ne odpre, nas pokliči na 069 304 944.':'Your messages app is opening with the text ready – just send it. If it does not open, call us on 069 304 944.',
+    '069 304 944 · Bežigrad 6, Ljubljana':'069 304 944 · Bežigrad 6, Ljubljana',
+    'Izberi storitev in želeni dan. Ob pošiljanju se pripravi SMS z vsemi podatki, termin pa ti potrdimo po telefonu.':'Choose a service and a preferred day. Sending prepares a text message with all the details, and we confirm the appointment by phone.',
+    'Pošlji rezervacijo s SMS-om':'Send booking by text message',
+    'Kmalu.':'Coming soon.',
+    'Objavimo kmalu. Do takrat se za obisk dogovorimo po telefonu.':'Coming soon. Until then, please arrange a visit by phone.',
+    'Prikazani kosi so primeri iz ponudbe; izbor v trgovini se sproti spreminja. Za pomerjanje ali rezervacijo kosa nam pošlji SMS ali pokliči.':'The pieces shown are examples from our range; the selection in the shop changes all the time. To try on or reserve a piece, send us a text or call.',
+    'Nekatere fotografije so simbolične (Unsplash, prosta licenca) in jih postopno nadomeščamo s fotografijami ULANNI.':'Some photos are illustrative (Unsplash, free licence) and are gradually being replaced with ULANNI photos.',
+    'od 25 €':'from 25 €',
+    'Svetovanje na daljavo je že na voljo. Spletni tečaji se odpirajo v naslednji fazi; cene in datumi še niso določeni.':'Remote advice is already available. Online courses open in the next phase; prices and dates are not set yet.',
+    'Pozdravljeni, Ulanni! Želim rezervirati termin:':'Hello Ulanni! I would like to book:',
+    /* podstrani */
+    'Moda, šiviljstvo in preobrazbe':'Fashion, tailoring and makeovers',
+    'Oblačila z zgodbo, šiviljski atelje in stilske preobrazbe – vse na enem mestu, na Bežigradu.':'Clothes with a story, a tailoring atelier and style makeovers – all in one place, in Bežigrad.',
+    'Tečaji in učenje':'Courses and learning',
+    'Šivanje, predelave in slog – v živo v ateljeju ali doma, v svojem ritmu.':'Sewing, reworking and style – in person in the atelier or at home, at your own pace.',
+    'Preberi mojo zgodbo':'Read my story',
+    /* besedila, ki jih nastavi skripta */
+    'Čim prej':'As soon as possible','Dodaj fotografijo oblačila (neobvezno)':'Add a photo of the garment (optional)','Dodane fotografije':'Photos added',
+    'Pozdravljeni, Ulanni! Želim:':'Hello Ulanni! I would like:','Dan':'Day',
+    'Vpiši svoje ime.':'Please enter your name.','Vpiši telefon.':'Please enter your phone number.',
+    'Vpiši telefon ali e-pošto, da ti lahko potrdimo termin.':'Enter a phone number or email so we can confirm your appointment.',
+    'Preveri e-poštni naslov.':'Please check the email address.','Izberi želeni dan.':'Please choose a preferred day.'
+  };
+  var EN_TITLE=document.body.getAttribute('data-title-en')||document.title;
+  var EN_DESC=document.body.getAttribute('data-desc-en')||'';
+  var lang='sl', onLang=[];
+  function T(s){return lang==='en'&&EN[s]||s}
+  function norm(s){return s.replace(/\s+/g,' ').trim()}
+  var store=[];
+  (function collect(){
+    var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){
+      if(n.parentNode.closest('script,style,[data-dyn]'))return NodeFilter.FILTER_REJECT;
+      return EN[norm(n.nodeValue)]?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_SKIP}});
+    var n;while((n=w.nextNode()))store.push({n:n,sl:n.nodeValue});
+    $$('[alt],[placeholder],[aria-label]').forEach(function(el){
+      if(el.closest('[data-dyn]'))return;
+      ['alt','placeholder','aria-label'].forEach(function(a){var v=el.getAttribute(a);if(v&&EN[norm(v)])store.push({n:el,attr:a,sl:v})});
+    });
+  })();
+  var meta=$('meta[name=description]'),slTitle=document.title,slDesc=meta?meta.content:'';
+  function setLang(l,save){
+    lang=l==='en'?'en':'sl';
+    document.documentElement.lang=lang;
+    store.forEach(function(s){
+      var v=s.sl;
+      if(lang==='en'){var m=s.sl.match(/^(\s*)[\s\S]*?(\s*)$/);v=EN[norm(s.sl)];if(!s.attr)v=m[1]+v+m[2]}
+      if(s.attr)s.n.setAttribute(s.attr,v);else s.n.nodeValue=v;
+    });
+    document.title=lang==='en'?EN_TITLE:slTitle;
+    if(meta)meta.content=lang==='en'?EN_DESC:slDesc;
+    $$('.lang button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.lang===lang))});
+    if(save){try{localStorage.setItem('ulanni-lang',lang)}catch(e){}}
+    onLang.forEach(function(f){f()});
+  }
+  $$('.lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang,true)})});
+
+  /* ---------- meni ---------- */
+  var btn=document.getElementById('menuBtn'),nav=document.getElementById('mainnav');
+  function closeNav(){nav.setAttribute('data-open','false');btn.setAttribute('aria-expanded','false')}
+  btn.addEventListener('click',function(){
+    var open=nav.getAttribute('data-open')==='true';
+    nav.setAttribute('data-open',String(!open));
+    btn.setAttribute('aria-expanded',String(!open));
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.matchMedia('(max-width:760px)').matches)closeNav();
+  });
+
+  /* ---------- boutique filter ---------- */
+  var chips=document.querySelectorAll('.chip');
+  var items=document.querySelectorAll('#katalog .item');
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(o){o.setAttribute('aria-pressed',String(o===c))});
+      var f=c.dataset.filter;
+      items.forEach(function(it){it.hidden=!(f==='vse'||it.dataset.cat===f)});
+    });
+  });
+
+  function smsHref(b){return 'sms:+38669304944?&body='+encodeURIComponent(b)}
+
+  /* ---------- obrazec za rezervacijo ---------- */
+  var form=document.getElementById('inquiry'),ok=document.getElementById('formOk');
+  var err=document.getElementById('formErr');
+  if(form)form.addEventListener('submit',function(e){
+    e.preventDefault();
+    ok.setAttribute('data-shown','false');
+    var name=form.ime, tel=form.telefon, mail=form.epost, day=form.dan, msg='', bad=null;
+    if(!name.value.trim()){msg='Vpiši svoje ime.';bad=name}
+    else if(mail.value.trim()&&!mail.checkValidity()){msg='Preveri e-poštni naslov.';bad=mail}
+    else if(!day.value){msg='Izberi želeni dan.';bad=day}
+    err.textContent=msg?T(msg):'';
+    if(bad){bad.focus();return}
+    var svc=form.storitev,part=form.del_dneva,dtxt=day.value;
+    try{dtxt=new Intl.DateTimeFormat(lang==='en'?'en-GB':'sl-SI',{weekday:'long',day:'numeric',month:'long'}).format(new Date(day.value+'T12:00'))}catch(x){}
+    var b=T('Pozdravljeni, Ulanni! Želim rezervirati termin:')+' '+svc.options[svc.selectedIndex].textContent.trim()+'. '+T('Dan')+': '+dtxt+', '+part.options[part.selectedIndex].textContent.trim()+'.';
+    var note=form.sporocilo.value.trim(); if(note)b+=' '+note;
+    b+=' – '+name.value.trim()+(tel.value.trim()?', '+tel.value.trim():'')+(mail.value.trim()?', '+mail.value.trim():'');
+    ok.setAttribute('data-shown','true');
+    location.href=smsHref(b);
+  });
+
+  /* ---------- hitro naročilo: okno ---------- */
+  var qo=$('#qo'),qoForm=$('form',qo),qoErr=$('.form-err',qo),qoOk=$('.form-ok',qo);
+  function openQO(svc){
+    if(!qo||typeof qo.showModal!=='function')return false;
+    if(svc)$$('input[name=svc]',qo).forEach(function(r){r.checked=r.value===svc});
+    qoOk.setAttribute('data-shown','false');qoErr.textContent='';
+    smsBody();
+    qo.showModal();
+    $('input[name=name]',qo).focus();
+    return true;
+  }
+  document.addEventListener('click',function(e){
+    var t=e.target.closest('[data-qo]');
+    if(t&&openQO(t.dataset.qo)){e.preventDefault();closeNav()}
+  });
+  qo.addEventListener('click',function(e){if(e.target===qo||e.target.closest('[data-close]'))qo.close()});
+
+  /* želeni dan: naslednji trije tedni brez nedelj, v jeziku strani */
+  var daySel=$('select[name=day]',qo);
+  function fillDays(){
+    var keep=daySel.value,fmt;
+    try{fmt=new Intl.DateTimeFormat(lang==='en'?'en-GB':'sl-SI',{weekday:'long',day:'numeric',month:'long'})}catch(e){fmt={format:function(d){return d.toLocaleDateString()}}}
+    daySel.innerHTML='';
+    daySel.add(new Option(T('Čim prej'),'asap'));
+    var d=new Date();d.setHours(12,0,0,0);
+    for(var i=1;i<=21;i++){
+      d.setDate(d.getDate()+1);
+      if(d.getDay()===0)continue;
+      var iso=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+      daySel.add(new Option(fmt.format(d),iso));
+    }
+    if(keep)daySel.value=keep;
+    if(daySel.selectedIndex<0)daySel.selectedIndex=0;
+  }
+  fillDays();onLang.push(fillDays);
+
+  /* hitro naročilo: pripravi SMS z izpolnjenimi podatki */
+  function qoText(){
+    var sv=$('input[name=svc]:checked',qo),p=$('select[name=part]',qo),nm=$('input[name=name]',qo).value.trim();
+    var opt=function(sel){var o=sel&&sel.options[sel.selectedIndex];return o?o.textContent.trim():''};
+    return T('Pozdravljeni, Ulanni! Želim:')+' '+(sv?T(sv.value):'')+'. '+T('Dan')+': '+opt(daySel)+', '+opt(p)+'.'+(nm?' – '+nm:'');
+  }
+  function smsBody(){}
+  qoForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    qoOk.setAttribute('data-shown','false');
+    var nm=$('input[name=name]',qo),msg='',bad=null;
+    if(!nm.value.trim()){msg='Vpiši svoje ime.';bad=nm}
+    qoErr.textContent=msg?T(msg):'';
+    if(bad){bad.focus();return}
+    qoOk.setAttribute('data-shown','true');
+    location.href=smsHref(qoText());
+  });
+
+  /* plavajoči gumb: pokaže se po naslovnem delu, skrije pri obrazcu */
+  var fab=$('#fab'),hero=$('.hero-shot'),book=$('#inquiry');
+  function fabUp(){
+    var past=hero?hero.getBoundingClientRect().bottom<0:scrollY>500,r=book&&book.getBoundingClientRect();
+    fab.classList.toggle('show',past&&!(r&&r.top<innerHeight&&r.bottom>0));
+  }
+  window.addEventListener('scroll',fabUp,{passive:true});window.addEventListener('resize',fabUp);fabUp();
+
+  /* začetni jezik: ?lang=en v povezavi, sicer zadnja izbira obiskovalca, sicer slovenščina */
+  var start='sl';
+  try{start=localStorage.getItem('ulanni-lang')||start}catch(e){}
+  var qp=/[?&]lang=(en|sl)\b/.exec(location.search);if(qp)start=qp[1];
+  if(start==='en')setLang('en');
+})();
