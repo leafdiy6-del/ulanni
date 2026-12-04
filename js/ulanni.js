@@ -147,7 +147,7 @@
     'Novo zaživi.':'Something new comes alive.','ULANNI — lepo ostane. Novo zaživi.':'ULANNI — beauty stays. Something new comes alive.','Lepo ostane. Novo zaživi.':'Beauty stays. Something new comes alive.',
     'od 8 €':'from 8 €','od 11 €':'from 11 €','od 25 €':'from 25 €','po ceniku':'see price list',
     'Velikost M · svečana':'Size M · evening wear','Modni dodatek':'Accessory','Roza pletena torbica':'Pink knitted handbag','Biserni ročaj · ročno delo':'Pearl handle · handmade',
-    'Ženska v čipkasti obleki na zasneženi gozdni poti':'A woman in a lace dress on a snowy forest path',
+    'Ženska v kremnem kostimu in črni svileni bluzi s pentljo, s kremno torbico, v svetlem prostoru z belimi hortenzijami':'A woman in a cream suit and black silk pussy-bow blouse with a cream handbag, in a bright room with white hydrangeas',
     'Ženska v temnem plašču in čipkasti obleki v zasneženem gozdu':'A woman in a dark coat and lace dress in a snowy forest',
     'Čipkasta obleka v jesenskih barvah':'A lace dress in autumn colours',
     'Ženska v olivnem plašču in olivnih hlačah z bordo torbico':'A woman in an olive coat and olive trousers with a burgundy handbag',

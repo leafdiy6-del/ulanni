@@ -166,6 +166,7 @@ figcaption{font-size:.84rem;letter-spacing:.14em;text-transform:uppercase;color:
 .ph--portrait{aspect-ratio:3/4}
 .ph--square{aspect-ratio:1/1}
 .hero-shot{position:relative}
+.hero-shot .banner{height:auto}
 .hero-shot::after{
   content:"";position:absolute;inset:0 0 auto;height:9%;pointer-events:none;
   background:linear-gradient(to bottom,var(--cream),rgba(244,239,229,0));
@@ -303,6 +304,7 @@ textarea{min-height:130px;resize:vertical}
   .nav[data-open="true"]{display:flex}
   .nav a{width:100%;padding:13px 0;font-size:1.05rem}
   .banner,.banner--tall,.banner--slim{aspect-ratio:4/3}
+  .hero-shot .banner{aspect-ratio:2/3}
   .banner--slim{aspect-ratio:16/9}
 }
 #vrednote .grid{grid-template-columns:repeat(5,1fr);gap:16px}
