@@ -235,6 +235,13 @@
     'Moja zgodba':'My story',
     'Ženska v kariranem suknjiču in rjavih hlačah v ateljeju ULANNI, ob tabli z napisom Moda z dušo, za lepši jutri':'A woman in a tartan jacket and brown trousers in the ULANNI atelier, by a chalkboard reading “Fashion with soul, for a better tomorrow”',
     'Moda z dušo, za lepši jutri':'Fashion with soul, for a better tomorrow',
+    /* stil in preobrazbe: portreti */
+    'Ženska z očali v kremnem suknjiču z zlatimi gumbi, ob belih hortenzijah':'A woman with glasses in a cream jacket with gold buttons, by white hydrangeas',
+    'Kremni toni in zlati detajli':'Cream tones and gold details',
+    'Ženska v črni svileni bluzi in kremnem suknjiču z bisernim brošem':'A woman in a black silk blouse and a cream jacket with a pearl brooch',
+    'Kontrast črne in kremne':'Black and cream in contrast',
+    'Ženska v črnem suknjiču in beli srajci, z verižico':'A woman in a black blazer and white shirt, with a necklace',
+    'Klasični poslovni slog':'Classic business style',
     /* cenik tečajev (Ulanni_4) */
     'Dnevne ustvarjalne delavnice (3–4 šolske ure)':'One-day creative workshops (3–4 lessons)',
     'Osnove popravil in krajšanja':'Repair and shortening basics',
