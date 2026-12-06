@@ -432,6 +432,17 @@
     'Program MOJA NOVA JAZ – večtedenska celostna preobrazba':'MY NEW SELF programme – a multi-week complete transformation',
     'Celostna preobrazba (s pričesko, ličenjem in fotografiranjem)':'Complete transformation (with hair, make-up and photo shoot)',
     'Vse o programu':'All about the programme',
+    /* darilni bon */
+    'Darilni bon':'Gift voucher',
+    'Podarite osebni sijaj':'Give the gift of a personal glow',
+    'Ta darilni bon prinaša doživetje osebne barvne diagnostike (12 podtipov) in stilskega svetovanja, ki razkrije odtenke, v katerih vaš obraz naravno zažari.':'This gift voucher brings the experience of a personal colour analysis (12 sub-types) and style advice that reveals the shades in which your face naturally glows.',
+    'Sprednja stran':'Front',
+    'Zadnja stran':'Back',
+    'Darilni bon ULANNI, sprednja stran: Darilni bon – osebno barvno in stilsko svetovanje, »Eleganca je edina lepota, ki nikoli ne zbledi.«, metulj in napis Lepo ostane. Novo zaživi.':'ULANNI gift voucher, front: Gift voucher – personal colour and style advice, “Elegance is the only beauty that never fades.”, a butterfly and the words Beauty stays. The new comes alive.',
+    'Darilni bon ULANNI, zadnja stran: Podarite osebni sijaj, s polji za ime, darovalca, storitev ali znesek, številko bona, veljavnost ter datum in podpis':'ULANNI gift voucher, back: Give the gift of a personal glow, with fields for name, giver, service or amount, voucher number, validity, date and signature',
+    'Bon lahko podariš za katerokoli storitev ULANNI ali za poljuben znesek. Rezervacija termina po predhodnem dogovoru.':'You can give a voucher for any ULANNI service or for any amount. Appointments by prior arrangement.',
+    'Naroči darilni bon':'Order a gift voucher',
+    'Poglej darilni bon':'See the gift voucher',
     /* besedila, ki jih nastavi skripta */
     'Čim prej':'As soon as possible','Dodaj fotografijo oblačila (neobvezno)':'Add a photo of the garment (optional)','Dodane fotografije':'Photos added',
     'Pozdravljeni, Ulanni! Želim:':'Hello Ulanni! I would like:','Dan':'Day',
