@@ -534,6 +534,7 @@ dialog.qo::backdrop{background:rgba(46,51,39,.5);backdrop-filter:blur(3px)}
 .stages b{display:block;font-family:var(--display);font-weight:400;font-size:1.5rem;color:var(--cream);text-transform:uppercase;letter-spacing:.06em}
 .stages span{color:#DED8C7;font-size:.98rem}
 .mnj-cta{text-align:center}
+.mnj-cta p{margin-inline:auto}
 .mnj-cta .bf{margin:0 auto 10px}
 .mnj-cta .story__quote{margin:20px auto 40px;text-align:left;max-width:34ch}
 .mnj-cta h2,.mnj-cta .lead{margin-inline:auto;max-width:30ch}
