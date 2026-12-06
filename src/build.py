@@ -24,7 +24,7 @@ NAV = [
     ('ljubljana-dor.html', "Ljubljana D'OR", 'gold'),
     ('./#kontakt', 'Kontakt', ''),
 ]
-ORDER = ['index.html', 'zgodba.html', 'storitve.html', 'moja-nova-jaz.html', 'ustvarjalnica.html', 'cenik.html', 'ljubljana-dor.html']
+ORDER = ['index.html', 'zgodba.html', 'storitve.html', 'moja-nova-jaz.html', 'ustvarjalnica.html', 'cenik.html', 'ljubljana-dor.html', 'zasebnost.html']
 
 
 def read(p):
