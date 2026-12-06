@@ -18,12 +18,13 @@ SITE = 'https://ulanni.si/'
 NAV = [
     ('zgodba.html', 'Moja zgodba', ''),
     ('storitve.html', 'Storitve', ''),
+    ('moja-nova-jaz.html', 'Moja nova jaz', 'nav-mnj'),
     ('ustvarjalnica.html', 'Ustvarjalnica', ''),
     ('cenik.html', 'Cenik', ''),
     ('ljubljana-dor.html', "Ljubljana D'OR", 'gold'),
     ('./#kontakt', 'Kontakt', ''),
 ]
-ORDER = ['index.html', 'zgodba.html', 'storitve.html', 'ustvarjalnica.html', 'cenik.html', 'ljubljana-dor.html']
+ORDER = ['index.html', 'zgodba.html', 'storitve.html', 'moja-nova-jaz.html', 'ustvarjalnica.html', 'cenik.html', 'ljubljana-dor.html']
 
 
 def read(p):
