@@ -448,6 +448,7 @@
     'Varstvo osebnih podatkov':'Privacy policy',
     'Kako ravnamo s podatki, ko obiščeš spletno stran ulanni.si ali nam pošlješ sporočilo.':'How we handle your data when you visit ulanni.si or send us a message.',
     'Velja od 6. 12. 2026.':'Valid from 6 December 2026.',
+    'Velja od 8. 12. 2026.':'Valid from 8 December 2026.',
     'Na kratko':'In short',
     'Spletna stran ne uporablja piškotkov in ne meri obiskanosti.':'This website uses no cookies and no visitor tracking.',
     'Obrazci na strani ne pošiljajo podatkov na noben strežnik. Na tvoji napravi pripravijo le besedilo SMS-a – podatke prejmemo šele, ko SMS pošlješ.':'The forms on this site send no data to any server. They only prepare the text of a message on your device – we receive your details only when you send that message.',
@@ -481,6 +482,43 @@
     '6. Spremembe':'6. Changes',
     'Če spletna stran dobi nove funkcije, na primer obrazec, ki pošilja e-pošto, ali e-novice, to besedilo ustrezno posodobimo. Datum veljavnosti je naveden na vrhu.':'If the website gets new features, such as a form that sends email or a newsletter, we will update this text. The date it applies from is shown at the top.',
     'Obrazec ne pošilja podatkov na strežnik – pripravi le SMS na tvoji napravi.':'This form sends no data to a server – it only prepares a text message on your device.',
+    /* rezervacija po e-pošti */
+    'Obrazec za rezervacijo pošlje vpisane podatke po e-pošti neposredno ULANNI. Hitro naročilo in gumbi za SMS na tvoji napravi pripravijo le besedilo SMS-a – te podatke prejmemo šele, ko SMS pošlješ.':'The booking form sends the details you enter by email directly to ULANNI. Quick order and the SMS buttons only prepare a text message on your device – we receive those details only when you send it.',
+    'Ko izpolniš obrazec za rezervacijo, nam pošlješ SMS ali nas pokličeš, prejmemo podatke, ki nam jih sporočiš: ime, telefonsko številko, po potrebi e-poštni naslov, izbrano storitev, želeni termin in vsebino sporočila. Pri darilnem bonu tudi ime obdarovanke ali obdarovanca in darovalca.':'When you fill in the booking form, text or call us, we receive the details you give us: your name, phone number, an email address if needed, the chosen service, the preferred time and the content of your message. For a gift voucher, also the names of the recipient and the giver.',
+    'Web3Forms':'Web3Forms',
+    'Storitev, ki podatke iz obrazca za rezervacijo posreduje na naš e-poštni naslov. Kopijo rezervacije hrani največ 3 mesece, nato se samodejno izbriše.':'A service that forwards the booking form details to our email address. It keeps a copy of each booking for at most 3 months, after which it is deleted automatically.',
+    'Kopije rezervacij pri storitvi Web3Forms se samodejno izbrišejo po 3 mesecih.':'Copies of bookings at Web3Forms are deleted automatically after 3 months.',
+    'Gmail (Google)':'Gmail (Google)',
+    /* zasebnost: darilce in e-novice (MailerLite) */
+    'Če se prijaviš za darilce, tvoj e-poštni naslov shranimo pri storitvi MailerLite, da ti pošljemo darilce in občasno e-novice ULANNI. Odjaviš se z enim klikom v vsakem e-sporočilu.':'If you sign up for the gift, we store your email address with MailerLite to send you the gift and the occasional ULANNI newsletter. You can unsubscribe with one click in every email.',
+    'Darilce in e-novice':'Gift and newsletter',
+    'Ko se na spletni strani prijaviš za darilce »Moj mali stilski navdih«, prejmemo tvoj e-poštni naslov. MailerLite ob prijavi zabeleži tudi čas prijave in IP naslov, pri poslanih e-sporočilih pa, ali je bilo sporočilo odprto in ali je bila kliknjena povezava.':'When you sign up on the website for the gift “Moj mali stilski navdih” (My little style inspiration), we receive your email address. MailerLite also records the time of sign-up and your IP address, and, for emails sent, whether the message was opened and whether a link was clicked.',
+    'E-poštni naslov uporabimo, da ti pošljemo darilce in občasno e-novice ULANNI. Pravna podlaga je tvoja privolitev (člen 6(1)(a) Splošne uredbe o varstvu podatkov), ki jo lahko kadar koli prekličeš s klikom na povezavo za odjavo v vsakem e-sporočilu ali s SMS-om na 069 304 944.':'We use your email address to send you the gift and the occasional ULANNI newsletter. The legal basis is your consent (Article 6(1)(a) of the General Data Protection Regulation), which you can withdraw at any time via the unsubscribe link in every email or by SMS to 069 304 944.',
+    'MailerLite (MailerLite Limited, Irska)':'MailerLite (MailerLite Limited, Ireland)',
+    'Storitev za pošiljanje darilca in e-novic. Pri njej hranimo e-poštne naslove prijavljenih in podatke o pošiljanju.':'The service that sends the gift and the newsletter. It stores the email addresses of subscribers and sending data.',
+    'Odgovore na e-novice prejemamo v e-poštni predal pri Googlu.':'We receive replies to the newsletter in an email inbox at Google.',
+    'Rezervacije iz obrazca in odgovore na e-novice prejemamo v e-poštni predal pri Googlu.':'We receive bookings from the form and replies to the newsletter in an email inbox at Google.',
+    'E-poštni naslov za darilce in e-novice hranimo, dokler se ne odjaviš. Po odjavi ostane označen kot odjavljen, da ti ne pošiljamo več sporočil.':'We keep your email address for the gift and newsletter until you unsubscribe. After that it stays marked as unsubscribed so that we send you no more messages.',
+    'Če spletna stran dobi nove funkcije, to besedilo ustrezno posodobimo. Datum veljavnosti je naveden na vrhu.':'If the website gets new features, we will update this text. The date it applies from is shown at the top.',
+    'Rezervacije iz obrazca prejemamo v e-poštni predal pri Googlu.':'We receive bookings from the form in an email inbox at Google.',
+    'Pri prenosu podatkov v ZDA se GitHub in Google sklicujeta na okvir EU-ZDA za zasebnost podatkov oziroma na standardne pogodbene klavzule Evropske komisije.':'For transfers of data to the USA, GitHub and Google rely on the EU-U.S. Data Privacy Framework or on the European Commission’s standard contractual clauses.',
+    'Sporočila, e-pošto in podatke o rezervacijah hranimo, dokler so potrebni za izvedbo storitve, najpozneje pa 12 mesecev po zadnjem stiku.':'We keep messages, emails and booking details as long as they are needed to provide the service, and no longer than 12 months after our last contact.',
+    'Če spletna stran dobi nove funkcije, na primer e-novice, to besedilo ustrezno posodobimo. Datum veljavnosti je naveden na vrhu.':'If the website gets new features, such as a newsletter, we will update this text. The date it applies from is shown at the top.',
+    'Izberi storitev in želeni dan ter pusti telefon ali e-pošto. Rezervacija pride neposredno k nam, termin pa ti potrdimo po telefonu ali e-pošti.':'Choose a service and a preferred day, and leave a phone number or email. Your booking comes straight to us, and we confirm the appointment by phone or email.',
+    'Pošiljanje ni uspelo. Pošlji nam SMS ali pokliči 069 304 944.':'Sending failed. Please send us a text or call 069 304 944.',
+    'Hvala! Rezervacijo smo prejeli. Termin ti potrdimo po telefonu ali e-pošti.':'Thank you! We have received your booking. We will confirm the appointment by phone or email.',
+    'Raje SMS ali klic?':'Prefer a text or a call?',
+    'Rezervacija se pošlje po e-pošti prek storitve Web3Forms.':'Your booking is sent by email via the Web3Forms service.',
+    /* darilce: Moj mali stilski navdih */
+    'Moj mali':'My little','Stilski navdih':'Style inspiration','5 strani · 10 minut':'5 pages · 10 minutes',
+    'Brezplačno darilce zate':'A free gift for you','Moj mali stilski navdih':'My little style inspiration',
+    '5 strani, ki ti bodo v 10 minutah pokazale, kako iz svoje omare izvleči najboljšo verzijo sebe.':'5 pages that show you, in 10 minutes, how to pull the best version of yourself out of your own wardrobe (in Slovenian).',
+    'Vpiši Gmail in darilce ti pošljem takoj.':'Enter your Gmail and I will send you the gift right away.','ime@gmail.com':'name@gmail.com','Pošlji mi darilce':'Send me the gift',
+    'Ob prijavi boš občasno prejela tudi e-novice ULANNI; odjaviš se z enim klikom. Več v':'By signing up you will also occasionally receive the ULANNI newsletter; you can unsubscribe with one click. More in the',
+    'varstvu osebnih podatkov':'privacy policy',
+    'Hvala! Preveri svoj Gmail – darilce je že na poti k tebi. Če ga ne vidiš, poglej tudi v mapo Promocije / Spam.':'Thank you! Check your Gmail – your gift is on its way. If you cannot see it, look in the Promotions / Spam folder too.',
+    'Vpiši veljaven e-poštni naslov.':'Please enter a valid email address.',
+    'Prijava ni uspela. Poskusi znova čez nekaj minut ali nam pošlji SMS na 069 304 944.':'Sign-up failed. Please try again in a few minutes or send us an SMS at 069 304 944.',
     /* besedila, ki jih nastavi skripta */
     'Čim prej':'As soon as possible','Dodaj fotografijo oblačila (neobvezno)':'Add a photo of the garment (optional)','Dodane fotografije':'Photos added',
     'Pozdravljeni, Ulanni! Želim:':'Hello Ulanni! I would like:','Dan':'Day',
@@ -546,25 +584,79 @@
 
   function smsHref(b){return 'sms:+38669304944?&body='+encodeURIComponent(b)}
 
-  /* ---------- obrazec za rezervacijo ---------- */
+  /* ---------- darilce: prijava v MailerLite ----------
+     ML_FORM = 'ID_računa/ID_obrazca' iz MailerLite (Forms → Embedded form → HTML koda, naslov .../jsonp/XXXX/forms/YYYY/subscribe).
+     Brez nastavitve je blok na objavljeni strani skrit; na lokalnem predogledu deluje kot prikaz brez pošiljanja. */
+  var ML_FORM='2850495/206328120954848847';
+  (function(){
+    var box=document.getElementById('darilce'),gf=document.getElementById('giftForm');
+    if(!box||!gf)return;
+    var local=/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+    if(!ML_FORM&&!local)return;
+    box.hidden=false;
+    var gm=document.getElementById('g-mail'),ge=document.getElementById('giftErr'),gok=document.getElementById('giftOk');
+    var gb=gf.querySelector('button');
+    function done(){gf.hidden=true;gok.setAttribute('data-shown','true');gok.focus&&gok.setAttribute('tabindex','-1');gok.focus()}
+    gf.addEventListener('submit',function(e){
+      e.preventDefault();ge.textContent='';
+      var v=(gm.value||'').trim();
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){ge.textContent=T('Vpiši veljaven e-poštni naslov.');gm.focus();return}
+      var hp=gf.querySelector('.hp');if(hp&&hp.value){done();return}
+      if(!ML_FORM){done();return}
+      gb.setAttribute('aria-busy','true');gb.disabled=true;
+      var p=ML_FORM.split('/');
+      fetch('https://assets.mailerlite.com/jsonp/'+p[0]+'/forms/'+p[1]+'/subscribe',{
+        method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},
+        body:'fields%5Bemail%5D='+encodeURIComponent(v)+'&ml-submit=1&anticsrf=true'
+      }).then(function(r){return r.json()}).then(function(j){
+        if(j&&j.success)done();else throw 0;
+      }).catch(function(){
+        ge.textContent=T('Prijava ni uspela. Poskusi znova čez nekaj minut ali nam pošlji SMS na 069 304 944.');
+      }).then(function(){gb.removeAttribute('aria-busy');gb.disabled=false});
+    });
+  })();
+
+  /* ---------- obrazec za rezervacijo ----------
+     Z ključem Web3Forms se rezervacija pošlje po e-pošti (prejemnik je nastavljen pri Web3Forms, ne na strani).
+     Brez ključa obrazec pripravi SMS kot doslej. */
+  var W3F_KEY=''; /* Web3Forms: '91b34620-280a-46e9-8d7e-2832ff58d4d0' – vklopi, ko Suzana potrdi e-naslov pri Web3Forms (in uporabi src/zasebnost-web3forms-email-mode.patch) */
   var form=document.getElementById('inquiry'),ok=document.getElementById('formOk');
-  var err=document.getElementById('formErr');
+  var err=document.getElementById('formErr'),sent=document.getElementById('formSent'),fail=document.getElementById('formFail');
+  var MAIL=!!W3F_KEY&&typeof fetch==='function';
+  if(form)form.setAttribute('data-mode',MAIL?'email':'sms');
   if(form)form.addEventListener('submit',function(e){
     e.preventDefault();
-    ok.setAttribute('data-shown','false');
+    ok.setAttribute('data-shown','false');sent.setAttribute('data-shown','false');fail.hidden=true;
     var name=form.ime, tel=form.telefon, mail=form.epost, day=form.dan, msg='', bad=null;
     if(!name.value.trim()){msg='Vpiši svoje ime.';bad=name}
+    else if(MAIL&&!tel.value.trim()&&!mail.value.trim()){msg='Vpiši telefon ali e-pošto, da ti lahko potrdimo termin.';bad=tel}
     else if(mail.value.trim()&&!mail.checkValidity()){msg='Preveri e-poštni naslov.';bad=mail}
     else if(!day.value){msg='Izberi želeni dan.';bad=day}
     err.textContent=msg?T(msg):'';
     if(bad){bad.focus();return}
-    var svc=form.storitev,part=form.del_dneva,dtxt=day.value;
-    try{dtxt=new Intl.DateTimeFormat(lang==='en'?'en-GB':'sl-SI',{weekday:'long',day:'numeric',month:'long'}).format(new Date(day.value+'T12:00'))}catch(x){}
-    var b=T('Pozdravljeni, Ulanni! Želim rezervirati termin:')+' '+svc.options[svc.selectedIndex].textContent.trim()+'. '+T('Dan')+': '+dtxt+', '+part.options[part.selectedIndex].textContent.trim()+'.';
-    var note=form.sporocilo.value.trim(); if(note)b+=' '+note;
+    var svc=form.storitev,part=form.del_dneva,dtxt=day.value,dsl=day.value;
+    var fmt=function(l){try{return new Intl.DateTimeFormat(l,{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(new Date(day.value+'T12:00'))}catch(x){return day.value}};
+    dtxt=fmt(lang==='en'?'en-GB':'sl-SI');dsl=fmt('sl-SI');
+    var svcT=svc.options[svc.selectedIndex].textContent.trim(),partT=part.options[part.selectedIndex].textContent.trim();
+    var note=form.sporocilo.value.trim();
+    var b=T('Pozdravljeni, Ulanni! Želim rezervirati termin:')+' '+svcT+'. '+T('Dan')+': '+dtxt+', '+partT+'.';
+    if(note)b+=' '+note;
     b+=' – '+name.value.trim()+(tel.value.trim()?', '+tel.value.trim():'')+(mail.value.trim()?', '+mail.value.trim():'');
-    ok.setAttribute('data-shown','true');
-    location.href=smsHref(b);
+    if(!MAIL){ok.setAttribute('data-shown','true');location.href=smsHref(b);return}
+    if(form.botcheck&&form.botcheck.checked){form.reset();sent.setAttribute('data-shown','true');return}
+    var data={access_key:W3F_KEY,subject:'Nova rezervacija – '+svcT+' – '+name.value.trim(),from_name:'Spletna stran ULANNI',
+      'Ime':name.value.trim(),'Telefon':tel.value.trim()||'–','E-pošta':mail.value.trim()||'–','Storitev':svcT,
+      'Želeni dan':dsl,'Del dneva':partT,'Sporočilo':note||'–','Jezik strani':lang==='en'?'angleščina':'slovenščina'};
+    if(mail.value.trim())data.replyto=mail.value.trim();
+    var btn=form.querySelector('button[type=submit]');btn.disabled=true;btn.setAttribute('aria-busy','true');
+    var done=function(good){
+      btn.disabled=false;btn.removeAttribute('aria-busy');
+      if(good){form.reset();sent.setAttribute('data-shown','true');sent.scrollIntoView({block:'nearest'})}
+      else{form.querySelector('.js-sms-fallback').href=smsHref(b);fail.hidden=false}
+    };
+    fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)})
+      .then(function(r){return r.json().then(function(j){done(r.ok&&j&&j.success!==false)},function(){done(r.ok)})})
+      .catch(function(){done(false)});
   });
 
   /* ---------- hitro naročilo: okno ---------- */

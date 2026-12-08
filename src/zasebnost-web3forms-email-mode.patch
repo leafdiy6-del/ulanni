@@ -1,0 +1,69 @@
+diff --git a/src/pages/zasebnost.html b/src/pages/zasebnost.html
+index 90a4780..63d9b4b 100644
+--- a/src/pages/zasebnost.html
++++ b/src/pages/zasebnost.html
+@@ -15,12 +15,13 @@ desc_en: How ULANNI, Bežigrad 6, Ljubljana, handles personal data on ulanni.si
+ 
+   <section class="band band--paper">
+     <div class="wrap legal">
+-      <p class="legal__date">Velja od 6. 12. 2026.</p>
++      <p class="legal__date">Velja od 8. 12. 2026.</p>
+ 
+       <h2>Na kratko</h2>
+       <ul class="ticks">
+         <li>Spletna stran ne uporablja piškotkov in ne meri obiskanosti.</li>
+-        <li>Obrazci na strani ne pošiljajo podatkov na noben strežnik. Na tvoji napravi pripravijo le besedilo SMS-a &ndash; podatke prejmemo šele, ko SMS pošlješ.</li>
++        <li>Obrazec za rezervacijo pošlje vpisane podatke po e-pošti neposredno ULANNI. Hitro naročilo in gumbi za SMS na tvoji napravi pripravijo le besedilo SMS-a &ndash; te podatke prejmemo šele, ko SMS pošlješ.</li>
++        <li>Če se prijaviš za darilce, tvoj e-poštni naslov shranimo pri storitvi MailerLite, da ti pošljemo darilce in občasno e-novice ULANNI. Odjaviš se z enim klikom v vsakem e-sporočilu.</li>
+         <li>Tvojih podatkov ne prodajamo in jih ne uporabljamo za oglaševanje.</li>
+       </ul>
+ 
+@@ -30,8 +31,11 @@ desc_en: How ULANNI, Bežigrad 6, Ljubljana, handles personal data on ulanni.si
+ 
+       <h2>2. Katere podatke obdelujemo in zakaj</h2>
+       <h3>Rezervacije, naročila, darilni boni in prijave</h3>
+-      <p>Ko nam pošlješ SMS ali nas pokličeš, prejmemo podatke, ki nam jih sporočiš: ime, telefonsko številko, po potrebi e-poštni naslov, izbrano storitev, želeni termin in vsebino sporočila. Pri darilnem bonu tudi ime obdarovanke ali obdarovanca in darovalca.</p>
++      <p>Ko izpolniš obrazec za rezervacijo, nam pošlješ SMS ali nas pokličeš, prejmemo podatke, ki nam jih sporočiš: ime, telefonsko številko, po potrebi e-poštni naslov, izbrano storitev, želeni termin in vsebino sporočila. Pri darilnem bonu tudi ime obdarovanke ali obdarovanca in darovalca.</p>
+       <p>Podatke uporabimo za dogovor o terminu, izvedbo storitve ali izdajo darilnega bona. Pravna podlaga je izvajanje pogodbe oziroma ukrepov pred njeno sklenitvijo, na tvojo zahtevo (člen 6(1)(b) Splošne uredbe o varstvu podatkov).</p>
++      <h3>Darilce in e-novice</h3>
++      <p>Ko se na spletni strani prijaviš za darilce &raquo;Moj mali stilski navdih&laquo;, prejmemo tvoj e-poštni naslov. MailerLite ob prijavi zabeleži tudi čas prijave in IP naslov, pri poslanih e-sporočilih pa, ali je bilo sporočilo odprto in ali je bila kliknjena povezava.</p>
++      <p>E-poštni naslov uporabimo, da ti pošljemo darilce in občasno e-novice ULANNI. Pravna podlaga je tvoja privolitev (člen 6(1)(a) Splošne uredbe o varstvu podatkov), ki jo lahko kadar koli prekličeš s klikom na povezavo za odjavo v vsakem e-sporočilu ali s SMS-om na 069 304 944.</p>
+       <h3>Obisk spletne strani</h3>
+       <p>Gostitelj spletne strani ob vsakem obisku samodejno zabeleži tehnične podatke: IP naslov, čas obiska, zahtevano stran in vrsto brskalnika. To je potrebno za varno in zanesljivo delovanje strani. Pravna podlaga je zakoniti interes (člen 6(1)(f) Splošne uredbe o varstvu podatkov).</p>
+       <h3>Izbira jezika</h3>
+@@ -40,17 +44,25 @@ desc_en: How ULANNI, Bežigrad 6, Ljubljana, handles personal data on ulanni.si
+       <h2>3. Zunanji ponudniki</h2>
+       <h3>GitHub Pages (GitHub, Inc., ZDA)</h3>
+       <p>Gostovanje spletne strani. GitHub obdeluje strežniške dnevnike z IP naslovi obiskovalcev.</p>
++      <h3>Web3Forms</h3>
++      <p>Storitev, ki podatke iz obrazca za rezervacijo posreduje na naš e-poštni naslov. Kopijo rezervacije hrani največ 3 mesece, nato se samodejno izbriše.</p>
++      <h3>MailerLite (MailerLite Limited, Irska)</h3>
++      <p>Storitev za pošiljanje darilca in e-novic. Pri njej hranimo e-poštne naslove prijavljenih in podatke o pošiljanju.</p>
++      <h3>Gmail (Google)</h3>
++      <p>Rezervacije iz obrazca in odgovore na e-novice prejemamo v e-poštni predal pri Googlu.</p>
+       <h3>Google Fonts (Google)</h3>
+       <p>Pisava Lato se naloži z Googlovih strežnikov, zato Google ob obisku prejme tvoj IP naslov.</p>
+       <h3>Instagram, Facebook in OpenStreetMap</h3>
+       <p>Na strani so le navadne povezave na te storitve. Ko povezavo odpreš, veljajo pravila zasebnosti posamezne storitve.</p>
+-      <p>Pri prenosu podatkov v ZDA se ponudnika sklicujeta na okvir EU-ZDA za zasebnost podatkov oziroma na standardne pogodbene klavzule Evropske komisije.</p>
++      <p>Pri prenosu podatkov v ZDA se GitHub in Google sklicujeta na okvir EU-ZDA za zasebnost podatkov oziroma na standardne pogodbene klavzule Evropske komisije.</p>
+ 
+       <h2>4. Koliko časa hranimo podatke</h2>
+       <ul class="price-notes">
+-        <li>Sporočila in podatke o rezervacijah hranimo, dokler so potrebni za izvedbo storitve, najpozneje pa 12 mesecev po zadnjem stiku.</li>
++        <li>Sporočila, e-pošto in podatke o rezervacijah hranimo, dokler so potrebni za izvedbo storitve, najpozneje pa 12 mesecev po zadnjem stiku.</li>
+         <li>Podatke o darilnem bonu hranimo do njegove unovčitve oziroma do poteka veljavnosti.</li>
+         <li>Račune hranimo toliko časa, kot zahteva zakonodaja.</li>
++        <li>Kopije rezervacij pri storitvi Web3Forms se samodejno izbrišejo po 3 mesecih.</li>
++        <li>E-poštni naslov za darilce in e-novice hranimo, dokler se ne odjaviš. Po odjavi ostane označen kot odjavljen, da ti ne pošiljamo več sporočil.</li>
+         <li>Strežniške dnevnike hrani gostitelj v skladu s svojimi pravili.</li>
+       </ul>
+ 
+@@ -60,6 +72,6 @@ desc_en: How ULANNI, Bežigrad 6, Ljubljana, handles personal data on ulanni.si
+       <p><a href="https://www.ip-rs.si/" target="_blank" rel="noopener">www.ip-rs.si</a></p>
+ 
+       <h2>6. Spremembe</h2>
+-      <p style="margin:0">Če spletna stran dobi nove funkcije, na primer obrazec, ki pošilja e-pošto, ali e-novice, to besedilo ustrezno posodobimo. Datum veljavnosti je naveden na vrhu.</p>
++      <p style="margin:0">Če spletna stran dobi nove funkcije, to besedilo ustrezno posodobimo. Datum veljavnosti je naveden na vrhu.</p>
+     </div>
+   </section>

@@ -198,6 +198,38 @@
     </div>
   </section>
 
+  <!-- ================= DARILCE: MOJ MALI STILSKI NAVDIH =================
+       Prijava gre v MailerLite (ključ v js/ulanni.js). Brez ključa je blok skrit, razen na lokalnem predogledu. -->
+  <section class="band band--powder darilce" id="darilce" hidden>
+    <div class="wrap gift__grid">
+      <div class="gift__cover" aria-hidden="true">
+        <svg class="bf"><use href="#butterfly"></use></svg>
+        <span class="gift__brand">ULANNI</span>
+        <span class="gift__house">Hiša modnih zgodb</span>
+        <span class="gift__t1">Moj mali</span>
+        <span class="gift__t2">Stilski navdih</span>
+        <span class="gift__flow">&#10047; &#10047; &#10047;</span>
+        <span class="gift__meta">5 strani &middot; 10 minut</span>
+      </div>
+      <div class="gift__body">
+        <p class="eyebrow">Brezplačno darilce zate</p>
+        <h2>Moj mali stilski navdih</h2>
+        <p>5 strani, ki ti bodo v 10 minutah pokazale, kako iz svoje omare izvleči najboljšo verzijo sebe.</p>
+        <form id="giftForm" class="gift__form" novalidate>
+          <label for="g-mail">Vpiši Gmail in darilce ti pošljem takoj.</label>
+          <div class="gift__row">
+            <input id="g-mail" name="email" type="email" autocomplete="email" placeholder="ime@gmail.com" required>
+            <input class="hp" type="text" name="spletna_stran" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button class="btn" type="submit">Pošlji mi darilce</button>
+          </div>
+          <p class="form-err" id="giftErr" role="alert"></p>
+          <p class="privacy-hint">Ob prijavi boš občasno prejela tudi e-novice ULANNI; odjaviš se z enim klikom. Več v <a href="zasebnost.html">varstvu osebnih podatkov</a>.</p>
+        </form>
+        <p class="form-ok gift__ok" id="giftOk" role="status">Hvala! Preveri svoj Gmail &ndash; darilce je že na poti k tebi. Če ga ne vidiš, poglej tudi v mapo Promocije / Spam.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- ================= MOJA ZGODBA – UVOD ================= -->
   <section class="band" id="zgodba-uvod">
     <div class="wrap split teaser">
@@ -248,9 +280,10 @@
           </dl>
           <p class="note">E-poštni naslov in odpiralni čas dodamo v kratkem.</p>
         </div>
-        <form id="inquiry" novalidate>
+        <form id="inquiry" data-mode="sms" novalidate>
           <h3 style="margin:0;color:var(--olive-deep)">Rezerviraj termin</h3>
-          <p style="margin:0;max-width:none;color:var(--ink-soft)">Izberi storitev in želeni dan. Ob pošiljanju se pripravi SMS z vsemi podatki, termin pa ti potrdimo po telefonu.</p>
+          <p class="m-sms" style="margin:0;max-width:none;color:var(--ink-soft)">Izberi storitev in želeni dan. Ob pošiljanju se pripravi SMS z vsemi podatki, termin pa ti potrdimo po telefonu.</p>
+          <p class="m-mail" style="margin:0;max-width:none;color:var(--ink-soft)">Izberi storitev in želeni dan ter pusti telefon ali e-pošto. Rezervacija pride neposredno k nam, termin pa ti potrdimo po telefonu ali e-pošti.</p>
           <div>
             <label for="f-name">Ime</label>
             <input id="f-name" name="ime" type="text" autocomplete="name" required>
@@ -295,10 +328,15 @@
             <label for="f-msg">Sporočilo (neobvezno)</label>
             <textarea id="f-msg" name="sporocilo" placeholder="Npr. dvoje hlač za krajšanje"></textarea>
           </div>
+          <label class="hp" aria-hidden="true">Ne izpolnjuj<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
           <p class="form-err" id="formErr" role="alert"></p>
-          <button class="btn btn--icon" type="submit"><svg class="i" aria-hidden="true"><use href="#i-sms"/></svg>Pošlji rezervacijo s SMS-om</button>
+          <p class="form-err m-mail" id="formFail" role="alert" hidden><span>Pošiljanje ni uspelo. Pošlji nam SMS ali pokliči 069 304 944.</span> <a class="js-sms-fallback" href="sms:+38669304944">Pošlji SMS</a></p>
+          <button class="btn btn--icon" type="submit"><svg class="i" aria-hidden="true"><use href="#i-sms"/></svg><span class="m-sms">Pošlji rezervacijo s SMS-om</span><span class="m-mail">Pošlji rezervacijo</span></button>
           <p class="form-ok" id="formOk" role="status">Odpira se aplikacija za sporočila z že pripravljenim besedilom &ndash; samo še pošlji. Če se ne odpre, nas pokliči na 069 304 944.</p>
-          <p class="privacy-hint"><span>Obrazec ne pošilja podatkov na strežnik &ndash; pripravi le SMS na tvoji napravi.</span> <a href="zasebnost.html">Varstvo osebnih podatkov</a></p>
+          <p class="form-ok" id="formSent" role="status">Hvala! Rezervacijo smo prejeli. Termin ti potrdimo po telefonu ali e-pošti.</p>
+          <p class="form-alt m-mail"><span>Raje SMS ali klic?</span> <a href="sms:+38669304944">Pošlji SMS</a> <a href="tel:+38669304944">069 304 944</a></p>
+          <p class="privacy-hint m-sms"><span>Obrazec ne pošilja podatkov na strežnik &ndash; pripravi le SMS na tvoji napravi.</span> <a href="zasebnost.html">Varstvo osebnih podatkov</a></p>
+          <p class="privacy-hint m-mail"><span>Rezervacija se pošlje po e-pošti prek storitve Web3Forms.</span> <a href="zasebnost.html">Varstvo osebnih podatkov</a></p>
         </form>
       </div>
     </div>
